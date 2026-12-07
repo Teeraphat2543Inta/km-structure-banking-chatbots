@@ -12,7 +12,7 @@ Author: Teeraphat Inta (Silpakorn University), teerapat2543jame@gmail.com. Code:
 |---|---|---|
 | Few example questions per answer (1–5) | Use a **two-level structure**. It lifts top-1 by about 4 points on Banking77 at 1–5 examples and, in every dataset, makes wrong answers land in the **right category** far more often (+6 to +16 points). Prefer centroid or kNN over a trained classifier at 1–2 examples (+3 to +5 points). | Fig. 1, Fig. 2, Fig. 15, H2 |
 | Plenty of examples (≥20 per answer) | **Structure no longer changes top-1** (a flat classifier is within about 1 point of a hierarchical one). Choose the hierarchy only for its safer errors, menus and maintainability, not for accuracy. | H1, Fig. 1 |
-| Designing the hierarchy | A **random** hierarchy costs about 4.5 points; a **hand-curated** taxonomy and a **data-driven cluster** taxonomy are within 0.2 points on top-1. Misplacing entries costs about 1 point per 10% misplaced. | H4, H5, Fig. 7, Fig. 8 |
+| Designing the hierarchy | A **random** hierarchy costs about 4.5 points; a **hand-curated** taxonomy and a **data-driven cluster** taxonomy are within 0.2 points on top-1. Misplacing 10% of the entries costs 0.4 points with all examples and 1.7 points with 10 examples per entry. | H4, H5, Fig. 7, Fig. 8 |
 | Adding new answers weekly | Index the new answers by **centroid, no retraining**: 50% accuracy on brand-new entries with 5 examples (64% with 10) against 21% (39%) for a retrained classifier that is 17× slower; a stale classifier scores 0%. | H8, Fig. 9 |
 | Out-of-scope questions | Offer a **top-3 menu** instead of a bare refusal: higher utility at every penalty tested. Class-max kNN is the worst detector (−9 AUROC points). | H6, H7, Fig. 5, Fig. 6 |
 | Thai | The ranking of structures **replicates in Thai** (machine-translated Banking77). Word segmentation (PyThaiNLP `newmm`) and plain character n-grams perform within about 1.5 points. | Part T, Fig. 13 |
@@ -205,7 +205,7 @@ A random hierarchy is clearly harmful (about 4.5 points below a flat classifier 
 | hier_soft_lr | 0.3  | 89.9 [89.7, 90.1] |
 | hier_soft_lr | 0.5  | 89.1 [88.9, 89.3] |
 
-Accuracy falls monotonically as more entries are misplaced, about 1 point for every 10% misplaced, and a hard-routed hierarchy is below the flat classifier at every misplacement level on Banking77 (H5). Soft routing is gentler than hard routing.
+Accuracy falls monotonically as more entries are misplaced (0.4 points at 10% misplaced with all examples, 1.7 points with 10 examples per entry; 2.4 and 6.4 points at 50%), and a hard-routed hierarchy is below the flat classifier at every misplacement level on Banking77 (H5). Soft routing is gentler than hard routing.
 
 ---
 
