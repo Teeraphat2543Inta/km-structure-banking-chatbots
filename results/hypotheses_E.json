@@ -1,0 +1,134 @@
+{
+ "E1": {
+  "claim": "sec beats best no-overlap fixed window (fix1000) by >=0.03 MRR@10",
+  "result": {
+   "diff": [
+    0.011,
+    -0.034,
+    0.0541
+   ]
+  },
+  "supported": false,
+  "p": 0.80525,
+  "p_holm": 1.0,
+  "supported_after_holm": false
+ },
+ "E2": {
+  "claim": "Recall@5 fix500 > fix200",
+  "result": {
+   "diff": [
+    0.08,
+    0.03,
+    0.14
+   ]
+  },
+  "supported": true,
+  "p": 0.001,
+  "p_holm": 0.008,
+  "supported_after_holm": true
+ },
+ "E3": {
+  "claim": "header helps: sec - sec_plain >= 0.02 MRR@10",
+  "result": {
+   "diff": [
+    0.055,
+    0.0105,
+    0.105
+   ]
+  },
+  "supported": false,
+  "p": 0.065,
+  "p_holm": 0.455,
+  "supported_after_holm": false
+ },
+ "E4": {
+  "claim": "parent_child not worse than sec by more than 0.02 MRR@10",
+  "result": {
+   "diff": [
+    -0.0279,
+    -0.0723,
+    0.0144
+   ]
+  },
+  "supported": false,
+  "p": 0.64725,
+  "p_holm": 1.0,
+  "supported_after_holm": false
+ },
+ "E5": {
+  "claim": "newmm and char3 within 0.03 MRR@10 of each other; both >=0.10 above whitespace (sec)",
+  "result": {
+   "newmm_minus_c3": [
+    -0.0172,
+    -0.0594,
+    0.0226
+   ],
+   "newmm_minus_ws": [
+    0.7584,
+    0.6844,
+    0.8256
+   ],
+   "c3_minus_ws": [
+    0.7756,
+    0.7017,
+    0.8455
+   ]
+  },
+  "supported": false,
+  "p": 0.27025,
+  "p_holm": 1.0,
+  "supported_after_holm": false
+ },
+ "E6": {
+  "claim": "20% overlap changes Recall@5 by less than 0.02 (fix500)",
+  "result": {
+   "diff": [
+    0.01,
+    -0.02,
+    0.05
+   ]
+  },
+  "supported": false,
+  "p": 0.35,
+  "p_holm": 1.0,
+  "supported_after_holm": false
+ },
+ "E7": {
+  "claim": "sec uses fewer context chars@5 than fix1000 and Recall@5 no more than 0.02 below",
+  "result": {
+   "cost_diff_chars": [
+    -2248.36,
+    -2436.8352,
+    -2043.9235
+   ],
+   "r5_diff": [
+    -0.03,
+    -0.07,
+    0.0
+   ]
+  },
+  "supported": false,
+  "p": 0.8009999999999999,
+  "p_holm": 1.0,
+  "supported_after_holm": false
+ },
+ "E8": {
+  "claim": "hier_route Recall@5 within 0.03 of flat sec; law Hit@3 >= 0.90",
+  "result": {
+   "r5_diff": [
+    -0.01,
+    -0.03,
+    0.0
+   ],
+   "law_hit3": [
+    0.99,
+    0.97,
+    1.0
+   ]
+  },
+  "supported": false,
+  "p": 0.07425,
+  "p_holm": 0.455,
+  "supported_after_holm": false
+ }
+}
