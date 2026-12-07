@@ -1,0 +1,773 @@
+id,intent,split,th,en
+0,Refund_not_showing_up,pool,ขอตรวจสอบเงินคืนล่าสุดในใบแจ้งยอดได้ไหม,Can I check my recent refund in my statement?
+1,Refund_not_showing_up,pool,ทำไมเงินคืนของฉันยังไม่ขึ้นในใบแจ้งยอด,Why hasn't my refund appeared on my statement?
+2,Refund_not_showing_up,pool,ฉันต้องการเงินคืนด่วนแต่ในบัญชียังไม่มีเงินเข้า,i need a refund right away but the funds aren't available in my account
+3,Refund_not_showing_up,pool,เงินคืนของฉันยังไม่เข้า,My refund isn't showing up
+4,Refund_not_showing_up,pool,ทำไมเงินคืนถึงนานขนาดนี้,What is taking so long with my refund?
+5,Refund_not_showing_up,pool,ฉันขอเงินคืนไปแล้วแต่ยังไม่ได้รับ,I asked for a refund but its not here yet
+6,Refund_not_showing_up,test,ทำไมไม่เห็นรายการเงินคืนในใบแจ้งยอด,Why isn't a refund showing on my statement?
+7,Refund_not_showing_up,test,ทำไมเงินคืนของฉันไม่ปรากฏในใบแจ้งยอด,How come my refund hasn't appeared on my statement?
+8,Refund_not_showing_up,test,ฉันไม่เห็นเงินคืนในบัญชีเลย,I cannot see a refund in my account
+9,Refund_not_showing_up,test,เงินคืนไม่แสดงในบัญชีของฉัน,The refund isn't appearing in my account
+10,activate_my_card,pool,ขั้นตอนการเปิดใช้งานบัตรใหม่คืออะไร,What is the process for activating a new card.
+11,activate_my_card,pool,ต้องเตรียมข้อมูลอะไรบ้างเพื่อเปิดใช้งานบัตร,What information do I need to gather in order to activate my card?
+12,activate_my_card,pool,ฉันลองเปิดใช้งานบัตรแล้วไม่สำเร็จ ต้องแก้ไขอย่างไร,I tried activating my card and it doesn't work how do I solve this problem?
+13,activate_my_card,pool,เปิดใช้งานบัตรของฉันได้อย่างไร,How do i activate my card
+14,activate_my_card,pool,ใช้บัตรใบใหม่ได้เลยไหม,Can I use my new card?
+15,activate_my_card,pool,ขอข้อมูลการเปิดใช้งานบัตรหน่อย,I need info on activating my card?
+16,activate_my_card,test,เปิดใช้งานบัตรได้ที่ไหน,Where can I activate my card?
+17,activate_my_card,test,ขอวิธีการเปิดใช้งานบัตร,Instructions for activating card
+18,activate_my_card,test,ฉันเพิ่งได้รับบัตรและอยากเปิดใช้งาน,I just received my card and I'd like to activate it.
+19,activate_my_card,test,เปิดใช้งานบัตรใบใหม่ทำอย่างไร,How do I activate my new card
+20,age_limit,pool,ลูกต้องอายุเท่าไรถึงจะเปิดบัญชีได้,How old do my kids need to be to open an account?
+21,age_limit,pool,เมื่อลูกโตขึ้นสามารถเปิดบัญชีของตัวเองได้ไหม,As my kids get older are they able to get set up with their own accounts?
+22,age_limit,pool,เปิดบัญชีใหม่มีเกณฑ์อายุขั้นต่ำเท่าไร,what is the age limit for opening a new account
+23,age_limit,pool,ลูกของฉันเปิดบัญชีได้ไหม,Can my children open an account?
+24,age_limit,pool,ฉันเปิดบัญชีให้ลูกได้ไหม,Can I open an account for my children?
+25,age_limit,pool,เปิดบัญชีแยกสำหรับลูกๆ ของฉันได้หรือเปล่า,Is it possible for me to set up separate accounts for my kids?
+26,age_limit,test,ฉันอยากเปิดบัญชีให้ลูก,I would like to get an account for my child.
+27,age_limit,test,ต้องอายุเท่าไรถึงเปิดบัญชีได้,How old do you have to be to open an account?
+28,age_limit,test,เปิดบัญชีได้ตอนอายุเท่าไร,At what age can I open an account?
+29,age_limit,test,ต้องมีอายุกี่ปี,How many years old do I have to be?
+30,apple_pay_or_google_pay,pool,ใช้บัตร American Express ผ่าน Apple Pay เติมเงินเข้าบัญชีไม่ได้,Unable to use my American Express with Apple Pay to top up my account
+31,apple_pay_or_google_pay,pool,เติมเงินด้วย Apple Watch ได้ไหม,Can an apple watch be used to tup-up?
+32,apple_pay_or_google_pay,pool,ฉันใช้ Apple Watch เติมเงินได้หรือไม่,Can I use my apple watch to top up?
+33,apple_pay_or_google_pay,pool,เติมเงินผ่าน Google Play ได้อย่างไร,How can I top up with Google play?
+34,apple_pay_or_google_pay,pool,เติมเงินด้วย Google Pay ได้ไหม,Is it possible for me to top up with Google Pay?
+35,apple_pay_or_google_pay,pool,เติมเงินด้วย Apple Watch ทำอย่างไร,How can I top up with my apple watch?
+36,apple_pay_or_google_pay,test,เติมเงินจากนาฬิกา Apple Watch ได้ไหม,Can top ups be done from an apple watch.
+37,apple_pay_or_google_pay,test,ฉันอยากเติมเงินด้วย Apple Watch,I want to top up with my Apple Watch.
+38,apple_pay_or_google_pay,test,เติมเงินด้วย Apple Pay ได้ไหม,Am I able to top up with Apple Pay?
+39,apple_pay_or_google_pay,test,American Express ใช้กับ Apple Pay ได้ แต่ทำไมเติมเงินไม่ได้,"My American express works with my apple pay, why is top up not working?"
+40,atm_support,pool,ถอนเงินได้ที่ไหนบ้าง,"
+Where can I withdraw money from?"
+41,atm_support,pool,บัตรนี้ใช้กับตู้ ATM ไหนได้บ้าง,What ATMs use this card?
+42,atm_support,pool,ต้องใช้ตู้ ATM ของธนาคารที่กำหนดเท่านั้นไหมถึงจะถอนเงินได้,Do I have to use a bank approved ATM to withdraw money?
+43,atm_support,pool,หาตู้ ATM ได้ที่ไหน,Where can I find an ATM?
+44,atm_support,pool,ตอนนี้ฉันต้องการตู้ ATM ด่วน,I need an ATM right now!
+45,atm_support,pool,มีรายชื่อตู้ ATM ที่รับบัตรนี้ไหม,Is there a list of ATMs that take this card?
+46,atm_support,test,ตู้ ATM ที่รับบัตรนี้อยู่ที่ไหนบ้าง,Where are the ATMs that accept this card?
+47,atm_support,test,ถอนเงินทำอย่างไร,How do I withdraw money?
+48,atm_support,test,ฉันใช้บัตรได้เฉพาะบางตู้ ATM หรือเปล่า,Am I limited to what ATM I can use my card?
+49,atm_support,test,ตู้ ATM ทุกตู้รับบัตรนี้ไหม,Do all ATMs accept this card?
+50,automatic_top_up,pool,ตั้งเติมเงินอัตโนมัติได้ไหม ทำอย่างไร,Can I auto-top up?  How do I do it?
+51,automatic_top_up,pool,มีฟีเจอร์เติมเงินอัตโนมัติไหม,Is there an automatic top up feature?
+52,automatic_top_up,pool,ยอดเงินต้องเหลือเท่าไรระบบถึงจะเติมให้,How low does the balance have to be before the system updates?
+53,automatic_top_up,pool,ถ้าเงินเหลือน้อย ระบบจะเติมเงินให้เองไหม,"If there isn't a lot of money left, will it automatically top-up money?"
+54,automatic_top_up,pool,บัญชีเติมเงินให้อัตโนมัติได้ไหม,Can it automatically top up my account?
+55,automatic_top_up,pool,การเติมเงินอัตโนมัติมีวงเงินจำกัดไหม,Does auto top-up have a limit?
+56,automatic_top_up,test,มีบริการเติมเงินอัตโนมัติหรือเปล่า,Is auto top up available?
+57,automatic_top_up,test,เติมเงินเข้าบัตรได้ครั้งละกี่บาทขั้นต่ำ,In what increments can I top-up my card?
+58,automatic_top_up,test,เข้าเมนูเติมเงินได้อย่างไร,How do I access the option to top up?
+59,automatic_top_up,test,ตั้งค่าเติมเงินอัตโนมัติอย่างไร,How do I auto top-up?
+60,balance_not_updated_after_bank_transfer,pool,โอนเงินแล้วนานแค่ไหนยอดถึงจะขึ้น,How long before transferred money shows up?
+61,balance_not_updated_after_bank_transfer,pool,ยอดคงเหลือของฉันไม่รวมรายการโอนล่าสุด,My balance doesn't include my latest transfer
+62,balance_not_updated_after_bank_transfer,pool,โอนเงินระหว่างธนาคารใช้เวลานานแค่ไหนกว่าจะเสร็จ,How long do bank transfers take to clear
+63,balance_not_updated_after_bank_transfer,pool,ยอดเงินในบัญชีไม่เปลี่ยนแปลงเลย,I don't see any change in my balance.
+64,balance_not_updated_after_bank_transfer,pool,ฉันโอนเงินเข้าบัญชีแล้วแต่ไม่แสดง,I transferred money to my account but it is not showing.
+65,balance_not_updated_after_bank_transfer,pool,เงินที่ฉันโอนไปอยู่ที่ไหน,Where is my money that I transfered?!
+66,balance_not_updated_after_bank_transfer,test,ดูรายการที่ฉันโอนไปได้อย่างไร,how do i see what i transferred
+67,balance_not_updated_after_bank_transfer,test,ฉันโอนเงินเข้าบัญชีตัวเองแล้วแต่ไม่ขึ้น,I did a money transfer to my account and it is not showing there.
+68,balance_not_updated_after_bank_transfer,test,ช่วยบอกหน่อยว่าทำไมยอดคงเหลือไม่เปลี่ยนหลังโอนเงิน,Tell me why my balance did not change when I tranferred cash.
+69,balance_not_updated_after_bank_transfer,test,รายการโอนของฉันค้างนานเกินไป,My transfer is pending too long.
+70,balance_not_updated_after_cheque_or_cash_deposit,pool,ฉันฝากเงินแล้วแต่ยอดคงเหลือยังไม่อัปเดต,I made a deposit and the balance hasn't been updated.
+71,balance_not_updated_after_cheque_or_cash_deposit,pool,ฝากเช็คแล้วแต่ยอดเงินยังไม่เปลี่ยน,The balance hasn't changed yet after depositing a cheque with some money.
+72,balance_not_updated_after_cheque_or_cash_deposit,pool,ทำไมไม่เห็นเช็คที่ฝากเมื่อเช้าในบัญชี,Why am I not seeing the check I deposited this morning in my account?
+73,balance_not_updated_after_cheque_or_cash_deposit,pool,ฉันฝากเงินสดเข้าบัญชีแล้วแต่ไม่แสดงรายการ,I did a cash deposit to my account but it doesn't show up
+74,balance_not_updated_after_cheque_or_cash_deposit,pool,ทำไมยอดไม่อัปเดตหลังฝากเช็คและเงินสด,Why isn't my balance updating after depositing cheques and cash.
+75,balance_not_updated_after_cheque_or_cash_deposit,pool,ฉันฝากเงินแล้วแต่ยอดยังไม่อัปเดต,I deposited money but my balance hasn't been updated yet.
+76,balance_not_updated_after_cheque_or_cash_deposit,test,ยอดเงินไม่ถูกต้อง ยังไม่อัปเดตรายการฝากเงินสดหรือเช็ค,My balance is not right. It has not been updated for the cash or cheque deposit.
+77,balance_not_updated_after_cheque_or_cash_deposit,test,ฉันฝากเช็คแล้วแต่ยังไม่ได้รับเงิน,"I deposited a check, but haven't received the funds for it."
+78,balance_not_updated_after_cheque_or_cash_deposit,test,สัปดาห์ก่อนฉันฝากเงินสดเข้าบัญชี แต่ยังไม่เห็นเงินเลย,Last week I put a cash deposit into my account and it is still isn't there.
+79,balance_not_updated_after_cheque_or_cash_deposit,test,ทำไมการฝากเช็คครั้งล่าสุดของฉันถึงช้ามาก,Why is my last cheque deposit taking so long?
+80,beneficiary_not_allowed,pool,ทำไมฉันใช้ผู้รับโอนที่บันทึกไว้ไม่ได้,Why can't I use my beneficiary?
+81,beneficiary_not_allowed,pool,ทำไมระบบไม่ให้ฉันโอนเงินไปยังผู้รับที่เลือก,Why was I denied the option to transfer money to a selected beneficiary?
+82,beneficiary_not_allowed,pool,ทำไมถึงโอนเงินไปบัญชีหนึ่งไม่ได้,Why would a transfer to an account not be allowed?
+83,beneficiary_not_allowed,pool,ทำไมฉันถึงเพิ่มผู้รับโอนบางรายไม่ได้,Why am I not allowed to add a certain beneficiary?
+84,beneficiary_not_allowed,pool,โอนเงินไปยังผู้รับไม่สำเร็จ เพราะอะไร,My transfer to a beneficiary did not go through.  Why?
+85,beneficiary_not_allowed,pool,ทำไมฉันส่งเงินให้ผู้รับไม่ได้,Why cant I send money to a beneficiary?
+86,beneficiary_not_allowed,test,ทำไมระบบไม่รับรายการโอนของฉัน ขึ้นข้อความผิดพลาดตลอด,"Why won't you take my transfer, I keep getting an error message."
+87,beneficiary_not_allowed,test,ทำไมฉันถึงโอนเงินให้ผู้รับรายนี้ไม่ได้,Why was I not allowed to do a transfer to a beneficiary?
+88,beneficiary_not_allowed,test,เหตุผลที่ผู้รับโอนของฉันถูกปฏิเสธคืออะไร,What is the reason for my beneficiary to be disallowed?
+89,beneficiary_not_allowed,test,การโอนเงินเข้าบัญชีของฉันถูกปฏิเสธ,A transfer to my account was denied.
+90,cancel_transfer,pool,มีรายการโอนเงินไปผิดบัญชี,There's been a transaction to the wrong account.
+91,cancel_transfer,pool,ฉันอยากยกเลิกรายการโอน,I would like to cancel a transfer
+92,cancel_transfer,pool,ต้องทำอย่างไรบ้างเพื่อยกเลิกรายการ,What are the steps I need to take to cancel a transaction?
+93,cancel_transfer,pool,ยกเลิกการเรียกเก็บเงินอย่างไร,How do i cancel a charge?
+94,cancel_transfer,pool,รายการที่ทำไปก่อนหน้านี้ต้องถูกย้อนกลับ,My transaction from earlier needs to be reversed.
+95,cancel_transfer,pool,ฉันไม่ต้องการโอนเงินแล้ว ยกเลิกรายการได้ไหม,"I no longer want to transfer funds, can we cancel that transaction?"
+96,cancel_transfer,test,ยกเลิกรายการที่ทำไปแล้วได้หรือเปล่า,Is it possible for a transaction to be cancelled?
+97,cancel_transfer,test,ฉันกำลังพยายามย้อนรายการที่ทำเมื่อเช้านี้,I am trying to revert a transcation I did this morning
+98,cancel_transfer,test,ฉันโอนเงินเข้าบัญชีตัวเองแล้วตอนนี้ต้องยกเลิก,I made a transfer into my account and now I need to cancel it
+99,cancel_transfer,test,ยกเลิกรายการต้องทำอย่างไร,How do I go about cancelling a transaction?
+100,card_about_to_expire,pool,บัตรของฉันใกล้หมดอายุ ขอบัตรใหม่ได้อย่างไร,"My card is expiring, how do I get a new one?"
+101,card_about_to_expire,pool,เปลี่ยนบัตรใหม่ทำอย่างไร,How do I replace my card?
+102,card_about_to_expire,pool,บัตรของฉันจะหมดอายุเร็วๆ นี้,My card expires soon
+103,card_about_to_expire,pool,บัตรใกล้หมดอายุแล้ว ต้องทำอย่างไร,"My card is about to expire, what do I do?"
+104,card_about_to_expire,pool,ก่อนบัตรหมดอายุฉันควรทำอะไรบ้าง,What steps should I take before my card expires?
+105,card_about_to_expire,pool,บัตรใหม่ในประเทศจีนมีข้อจำกัดไหม,Are there restrictions on new cards in China?
+106,card_about_to_expire,test,ถ้าบัตรใกล้หมดอายุต้องทำอย่างไร,What to do if my card is about to expire?
+107,card_about_to_expire,test,สั่งบัตรธนาคารใบใหม่ได้อย่างไร,How do I go about ordering a new bank card?
+108,card_about_to_expire,test,บัตรจะหมดอายุเร็วๆ นี้ ขอบัตรใหม่ได้อย่างไร,"Soon my card will expire, how do I get a new one?"
+109,card_about_to_expire,test,เปลี่ยนบัตรก่อนหมดอายุเดือนหน้าทำอย่างไร,How do I replace my card before it expires next month?
+110,card_acceptance,pool,บัตรของฉันใช้ได้ทุกที่ไหม,Is my card valid everywhere?
+111,card_acceptance,pool,มีที่ไหนที่บัตรของฉันใช้ไม่ได้ไหม,Is my card denied anywhere?
+112,card_acceptance,pool,บัตรของฉันใช้ได้ทุกร้านค้าหรือเปล่า,Will my card work at all merchant locations?
+113,card_acceptance,pool,ใช้บัตรนี้ซื้อของได้ที่ร้านไหนบ้าง,In which stores can I shop with this card?
+114,card_acceptance,pool,มีข้อจำกัดเรื่องสถานที่ใช้บัตรไหม,Are there any restrictions to where I can use my card?
+115,card_acceptance,pool,สถานประกอบการแห่งไหนรับบัตรของฉัน,Which establishments will accept my card?
+116,card_acceptance,test,บัตรนี้ร้านค้าไหนรับบ้าง,This card is accepted by what businesses?
+117,card_acceptance,test,มีรายชื่อร้านค้าที่รับบัตรนี้ไหม,Do you have a list of businesses that accept this card?
+118,card_acceptance,test,มีข้อจำกัดว่าฉันใช้บัตรได้ที่ไหนบ้างหรือเปล่า,Is there restrictions on where I can use my card?
+119,card_acceptance,test,ใช้บัตรได้ที่ไหนบ้าง,"
+Where can I use my card?"
+120,card_arrival,pool,บัตรใบใหม่ของฉันจะส่งถึงเมื่อไร,When will my new card be delivered?
+121,card_arrival,pool,ติดตามสถานะบัตรระหว่างจัดส่งได้ไหม,Can I track my card while it is in the process of delivery?
+122,card_arrival,pool,ใช้เวลานานแค่ไหนกว่าจะได้รับบัตรใหม่,How long does it take to recieve my new card?
+123,card_arrival,pool,เกิดอะไรขึ้น บัตรใหม่ของฉันอยู่ที่ไหน,"What's go on, where is my new card?"
+124,card_arrival,pool,บัตรของฉันอยู่ที่ไหน,Where is my card?
+125,card_arrival,pool,อีกนานไหมกว่าจะได้บัตรใหม่,How much longer is it going to take to get my new card?
+126,card_arrival,test,บัตรใหม่ยังไม่ส่งมาที่บ้านเลย เกิดอะไรขึ้น,My new card has not been delivered to my home yet. What is going on?
+127,card_arrival,test,ต้องรอนานแค่ไหนถึงจะได้บัตรใหม่,How long does it take for me to get my new card?
+128,card_arrival,test,ขอเลขพัสดุติดตามบัตรได้ไหม,can you share card tracking number?
+129,card_arrival,test,ฉันรอบัตรที่ออกให้เมื่อสัปดาห์ก่อนอยู่ ควรทำอย่างไร,I'm still waiting for my card that was issued a week ago. What should I do?
+130,card_delivery_estimate,pool,ถ้าอยากได้บัตรภายใน 2 วันต้องเสียเท่าไร,how much to get my card in 2 days?
+131,card_delivery_estimate,pool,จัดส่งไปสหรัฐอเมริกาใช้เวลานานแค่ไหน,How long is the delivery time to the US?
+132,card_delivery_estimate,pool,ส่งไปสหรัฐฯ จะถึงภายในกี่วัน,How long will it take to get to the US?
+133,card_delivery_estimate,pool,การจัดส่งไปสหรัฐฯ ใช้เวลากี่วัน,How long is delivery to the US?
+134,card_delivery_estimate,pool,บัตรของฉันจะมาเร็วๆ นี้ไหม,Will my card be here soon?
+135,card_delivery_estimate,pool,บัตรใช้เวลาส่งนานเท่าไร,How long does it take for the card to come?
+136,card_delivery_estimate,test,บัตรใช้เวลากี่วันถึงจะมาถึง,How long does it take for a card to arrive?
+137,card_delivery_estimate,test,ต้องรอบัตรนานแค่ไหน,How long is the wait for my card?
+138,card_delivery_estimate,test,ฉันจะได้รับบัตรทางไหน,How will I get my card?
+139,card_delivery_estimate,test,ส่งบัตรทางไปรษณีย์ถึงฉันจะใช้เวลานานแค่ไหน,How long will it take to have my card mailed to me?
+140,card_linking,pool,ฉันเจอบัตรแล้ว จะใช้งานได้อีกครั้งอย่างไร,"I found my card, how can I use it again?"
+141,card_linking,pool,ถ้าเจอบัตรที่หายแล้วเพิ่มกลับเข้าแอปได้ไหม,if i found a lost card can i put it back in app
+142,card_linking,pool,ฉันได้รับบัตรแล้ว จะให้แสดงในแอปได้อย่างไร,"I received my card, how do I get it to show in the app?"
+143,card_linking,pool,ฉันได้บัตรมาแล้ว เปิดใช้งานในแอปอย่างไร,"I've obtained the card, how do I enable it on the app?"
+144,card_linking,pool,ฉันไม่เห็นบัตรของฉันในแอปเลย,I don't see my card anywhere in the app.
+145,card_linking,pool,บัตรใหม่ไม่อยู่ในแอป จะเพิ่มเข้าไปได้อย่างไร,"My new card isn't in my app, how do I get it in there?"
+146,card_linking,test,ฉันเจอบัตรแล้ว จะเพิ่มเข้าแอปได้อย่างไร,I found my card. How can I put it into my app?
+147,card_linking,test,ช่วยบอกวิธีเพิ่มบัตรลงในแอปหน่อย,Can you tell me how to get my card on the app?
+148,card_linking,test,เพิ่มบัตรเข้าแอปอย่างไร,How do I get my card into the app?
+149,card_linking,test,เพิ่มบัตรใบใหม่ได้ที่ไหน,Where do I go to add a new card?
+150,card_not_working,pool,ฉันลองใช้บัตรแล้วแต่ใช้ไม่ได้,"I tried using my card, but it doesn't work."
+151,card_not_working,pool,บัตรของฉันใช้ไม่ได้อีกแล้ว,My card no longer works.
+152,card_not_working,pool,อยู่ๆ บัตรของฉันก็ใช้งานไม่ได้,"Out of the blue, my card stopped working."
+153,card_not_working,pool,บัตรของฉันใช้ไม่ได้,My card is not working.
+154,card_not_working,pool,ตรวจการตั้งค่าความปลอดภัยในแอปอย่างไร,How do I check security settings using the app?
+155,card_not_working,pool,ตรวจการตั้งค่าความปลอดภัยของบัตรอย่างไร,How do I check security settings on my card?
+156,card_not_working,test,บัตรของฉันดูเหมือนจะใช้ไม่ได้เลย,My card seems to not be working at all.
+157,card_not_working,test,บัตรของฉันใช้ไม่ได้ตอนนี้,My card won't work right now.
+158,card_not_working,test,ฉันลองใช้บัตรหลายร้านแล้วตอนนี้ใช้ไม่ได้,I tried using my card at multiple vendors and now it's not working.
+159,card_not_working,test,บัตรถูกปฏิเสธที่ร้านอาหารวันนี้ และฉันไม่รู้ว่าเกิดจากอะไร,My card was declined at a restaurant today and I don't know what the problem is.
+160,card_payment_fee_charged,pool,ค่าธรรมเนียมนี้ไม่ควรมีหลังจากที่ฉันจ่ายด้วยบัตร,This fee shouldn't be there after I paid with a card.
+161,card_payment_fee_charged,pool,ฉันถูกเรียกเก็บเงินเพิ่มเมื่อซื้อของด้วยบัตร,I was charged an additional amount of money for making a purchase with my card
+162,card_payment_fee_charged,pool,ทำไมฉันถูกเก็บค่าธรรมเนียมเพิ่มเมื่อใช้บัตร,Why was I charged an extra fee when using the card?
+163,card_payment_fee_charged,pool,มีการเรียกเก็บเงินตอนที่ฉันใช้บัตร,There was a charge applied when I used my card.
+164,card_payment_fee_charged,pool,ทำไมฉันถูกเก็บเงินเพราะใช้บัตร,Why am I being a charged for using my card?
+165,card_payment_fee_charged,pool,ใครเก็บค่าธรรมเนียมฉันที่จ่ายด้วยบัตร,Who charged me a fee for paying by card?
+166,card_payment_fee_charged,test,ฉันสังเกตเห็นค่าธรรมเนียมเพิ่มตอนจ่ายด้วยบัตร,I noticed an extra fee when I paid with my card.
+167,card_payment_fee_charged,test,ตอนนี้จ่ายด้วยบัตรมีค่าธรรมเนียมแล้วหรือ,Do you have charges now when you pay with a card?
+168,card_payment_fee_charged,test,ฉันโกรธมากที่ถูกเก็บเงินเพราะใช้บัตร,I am angry that I got charged for using my card.
+169,card_payment_fee_charged,test,การโดนเก็บค่าธรรมเนียมเพิ่มเมื่อจ่ายด้วยบัตรเป็นเรื่องปกติไหม,Is it normal to be charged an extra fee when paying with my card?
+170,card_payment_not_recognised,pool,ทำไมในแอปมีรายการชำระเงินที่ฉันไม่ได้ทำ,Why is there a payment I didn't do in my app?
+171,card_payment_not_recognised,pool,มีรายการชำระเงินในแอปที่ฉันไม่ได้ทำ,I didn't make a payment that shows in my app.
+172,card_payment_not_recognised,pool,มีรายการชำระเงินในแอปที่ฉันไม่รู้จัก,There's a payment in the app I don't recognize.
+173,card_payment_not_recognised,pool,ทำไมมีรายการจ่ายด้วยบัตรที่ไม่รู้จัก,Why is there an unknown card payment?
+174,card_payment_not_recognised,pool,มีรายการเรียกเก็บเงินที่ฉันไม่รู้จัก,There is  a charge I don't recognize.
+175,card_payment_not_recognised,pool,ฉันไม่รู้จักรายการเรียกเก็บเงินบนบัตรของฉัน,i dont recognize a charge on my card
+176,card_payment_not_recognised,test,ฉันไม่ได้ทำรายการชำระเงินนี้,I did not do this payment
+177,card_payment_not_recognised,test,ทำไมใบแจ้งยอดมีรายการชำระเงินแปลกๆ,Why do I have a strange payment on my statement?
+178,card_payment_not_recognised,test,มีรายการชำระเงินด้วยบัตรของฉันที่ฉันไม่รู้จักเลย,There is a payment made with my card that I don't recognize at all.
+179,card_payment_not_recognised,test,มีรายการจ่ายด้วยบัตรที่ฉันไม่คุ้นเคย,There is a card payment I'm not familiar with.
+180,card_payment_wrong_exchange_rate,pool,ฉันซื้อของตอนเดินทางและอัตราแลกเปลี่ยนที่ใช้ไม่ถูกต้อง,"I purchased something while traveling, and the exchange rate applied was wrong."
+181,card_payment_wrong_exchange_rate,pool,ฉันซื้อสินค้าแล้วเพิ่งเห็นว่าอัตราแลกเปลี่ยนผิด,I bought an item then noticed the exchange rate was wrong.
+182,card_payment_wrong_exchange_rate,pool,ฉันซื้อสินค้าด้วยอัตราแลกเปลี่ยนที่ผิด,I bought an item at the wrong exchange rate.
+183,card_payment_wrong_exchange_rate,pool,อัตราแลกเปลี่ยนที่ใช้กับการซื้อของต่างประเทศของฉันไม่ถูกต้อง,The exchange rate applied is wrong for my international purchase.
+184,card_payment_wrong_exchange_rate,pool,อัตราแลกเปลี่ยนของรายการซื้อไม่ถูกต้อง,Exchange rate on a purchase was incorrect
+185,card_payment_wrong_exchange_rate,pool,อัตราแลกเปลี่ยนจากการจ่ายด้วยบัตรของฉันไม่ถูกต้อง,The exchange rate from my card payment isn't right.
+186,card_payment_wrong_exchange_rate,test,ฉันซื้อของและไม่เห็นด้วยกับอัตราแลกเปลี่ยนที่ใช้,I bought something and I take issue with the exchange rate applied.
+187,card_payment_wrong_exchange_rate,test,นี่คืออัตราแลกเปลี่ยนระหว่างธนาคารจริงหรือ อัตรานี้แย่มาก,Are you sure this is the interbank exchange rate? This rate is really bad.
+188,card_payment_wrong_exchange_rate,test,ฉันถูกคิดอัตราแลกเปลี่ยนผิดในรายการซื้อ,I was charged the wrong exchange rate on a purchase
+189,card_payment_wrong_exchange_rate,test,อัตราแลกเปลี่ยนของสินค้าที่ซื้อไม่ถูกต้อง,The exchange rate is incorrect for something I bought
+190,card_swallowed,pool,ตู้ ATM ไม่คืนบัตรให้ฉัน,An ATM machine didn't give me back my card.
+191,card_swallowed,pool,ตู้ ATM กลืนบัตรของฉัน,The ATM stole my card!
+192,card_swallowed,pool,บัตรติดอยู่ในตู้ ATM ต้องทำอย่างไร,"My card got trapped inside an ATM, what should I do?"
+193,card_swallowed,pool,เอาบัตรออกจากตู้ ATM ได้อย่างไร,How can I get my card out of the ATM?
+194,card_swallowed,pool,ช่วยส่งบัตรใหม่ให้หน่อย ตู้ ATM กลืนบัตรฉันไป,Please send a new card; the ATM ate mine.
+195,card_swallowed,pool,ตู้ ATM ที่บัตรติดอยู่ต้องทำอย่างไร,What should I do with my stuck ATM?
+196,card_swallowed,test,ฉันเอาบัตรออกจากตู้ ATM ไม่ได้,I can't get my card out of the ATM
+197,card_swallowed,test,ช่วยด้วย ตู้ ATM กลืนบัตรฉัน ต้องทำอย่างไร,"Please help, the atm swallowed my card, what do I do?"
+198,card_swallowed,test,ตู้ ATM ไม่ยอมคืนบัตรให้ฉัน,The ATM machine would not give my card back
+199,card_swallowed,test,ถ้าตู้ ATM ยึดบัตรไว้ต้องทำอย่างไร,what do I need to do if the ATM kept my card?
+200,cash_withdrawal_charge,pool,ฉันถูกเก็บค่าธรรมเนียมที่กดเงินสด,I have been charged a fee for getting cash
+201,cash_withdrawal_charge,pool,ทำไมฉันถูกเก็บเงินตอนกดเงินสด,Why am I being charged for getting cash?
+202,cash_withdrawal_charge,pool,ฉันทำรายการที่ตู้ ATM และถูกเก็บเงินเพิ่ม,I made a transaction at an atm and was charged extra for it.
+203,cash_withdrawal_charge,pool,ทำไมฉันถึงถูกเก็บค่าธรรมเนียมเพิ่มที่ใช้ตู้ ATM,Is there a reason I was charged an extra fee for using the ATM?
+204,cash_withdrawal_charge,pool,ตอนฉันถอนเงิน ทำไมมีค่าธรรมเนียมเพิ่ม,"When I withdrew my money, why was there an extra charge?"
+205,cash_withdrawal_charge,pool,จะหลีกเลี่ยงค่าธรรมเนียมการใช้ตู้ ATM ได้อย่างไร,How do I avoid a fee to use an ATM?
+206,cash_withdrawal_charge,test,ทำไมมีค่าธรรมเนียมตอนฉันถอนเงิน,Why is there a charge when I took out money?
+207,cash_withdrawal_charge,test,การถอนเงินสดมีค่าธรรมเนียมไหม,to cash withdrawals charge me?
+208,cash_withdrawal_charge,test,การถอนเงินมีค่าธรรมเนียมหรือเปล่า,is there a charge on withdrawals?
+209,cash_withdrawal_charge,test,ทำไมคุณเก็บเงินฉันเพิ่มตอนถอนเงินสด,Why did you charge me extra when I withdrew cash?
+210,cash_withdrawal_not_recognised,pool,แอปแสดงการถอนเงินที่ฉันไม่ได้ทำหรือไม่ได้อนุญาต,The app shows a withdrawal that I did not make or authorize.
+211,cash_withdrawal_not_recognised,pool,แอปบอกว่าฉันถอนเงินสด แต่ฉันไม่ได้ถอน,The app says I made a cash withdrawal that I didn't make
+212,cash_withdrawal_not_recognised,pool,ทำไมมีเงินสดที่ฉันไม่ได้ฝากอยู่ในบัญชี,Why is there some cash that I did not deposit in my account?
+213,cash_withdrawal_not_recognised,pool,ฉันไม่รู้จักรายการถอนเงินนี้ในใบแจ้งยอด,I don't recognize this withdrawal on my statement
+214,cash_withdrawal_not_recognised,pool,ทำไมในแอปมีรายการถอนเงินที่ฉันไม่รู้ที่มา,Why do I see a random withdrawal in my app?
+215,cash_withdrawal_not_recognised,pool,มีการถอนเงินสดที่ฉันไม่ได้ทำ,A cash withdrawal has been done that I didn't do.
+216,cash_withdrawal_not_recognised,test,แอปบอกว่าฉันกดเงินจากตู้ ATM แต่ฉันไม่ได้ทำรายการใดเลย,"According to the app, I got cash from an ATM but I haven't made any transactions."
+217,cash_withdrawal_not_recognised,test,มีการถอนเงินสดที่ฉันมั่นใจว่าไม่ได้ทำ,There's a cash withdrawal I am certain I did not make
+218,cash_withdrawal_not_recognised,test,ฉันเห็นรายการที่ไม่ได้รับอนุญาตในบัญชีผ่านแอป,"I am seeing unathorized transactions in the app, on my account."
+219,cash_withdrawal_not_recognised,test,ฉันเชื่อว่าบัตรถูกนำไปใช้โดยมิชอบ เพราะมีการถอนเงินสดที่ฉันไม่รู้จัก,I believe my card has been compromised as there's a cash withdrawal I don't recognize.
+220,change_pin,pool,เปลี่ยนรหัส PIN ของฉันได้อย่างไร,How can I change my Rowlock ?
+221,change_pin,pool,เปลี่ยนรหัส PIN ได้อย่างไรและต้องไปที่ไหน,In what way can I change my PIN and where do I need to be?
+222,change_pin,pool,ช่วยฉันเปลี่ยนรหัส PIN หน่อย,Help me with a PIN change.
+223,change_pin,pool,ขั้นตอนการเปลี่ยนรหัส PIN เป็นรหัสใหม่คืออะไร,What are the steps to change my PIN to something else?
+224,change_pin,pool,ฉันเปลี่ยนรหัส PIN ที่ไหนก็ได้ไหม,Am I allowed to change my PIN anywhere?
+225,change_pin,pool,กระบวนการเปลี่ยนรหัส PIN เป็นอย่างไร,What is the process to change my PIN?
+226,change_pin,test,เปลี่ยนรหัส PIN ได้ที่ตู้ ATM ไหน,At what ATM can I change my PIN?
+227,change_pin,test,เปลี่ยนรหัส PIN ที่ต่างประเทศได้ไหม,Can I change my PIN abroad?
+228,change_pin,test,เปลี่ยนรหัส PIN ตอนไปเที่ยวได้ไหม,Can I change my PIN on holiday?
+229,change_pin,test,ฉันอยากเปลี่ยนรหัส PIN,I want to change my PIN.
+230,compromised_card,pool,มีความเคลื่อนไหวผิดปกติในบัญชี และฉันเชื่อว่ามีคนเอาบัตรของฉันไป,There is unusual activity on my account and I believe someone took my card.
+231,compromised_card,pool,ฉันอยากยกเลิกบัตร ฉันคิดว่ามีคนอื่นกำลังใช้อยู่,I want to cancel my card. I think someone else is using it.
+232,compromised_card,pool,ฉันคิดว่ามีคนใช้บัตรของฉันโดยไม่ได้รับอนุญาต,I think that somebody is utilizing my card without my authorization!
+233,compromised_card,pool,ฉันไม่ได้ทำรายการเหล่านี้ ฉันคิดว่าข้อมูลบัตรอาจถูกขโมย,"i didnt make these transactions, i think my card details might be stolen"
+234,compromised_card,pool,ฉันไม่แน่ใจ แต่คิดว่าอาจมีคนใช้บัตรของฉันอยู่,"I can't be sure, but I think that someone may be using my card."
+235,compromised_card,pool,บัตรของฉันถูกใช้โดยไม่ได้รับอนุญาต ต้องทำอย่างไร,"My card was used without my permission, what do I do?"
+236,compromised_card,test,ถ้าคิดว่ามีคนใช้บัตรของฉันต้องทำอย่างไร,What do I do if I think someone has used my card?
+237,compromised_card,test,ฉันควรทำอย่างไรถ้าสงสัยว่ามีคนใช้บัตรของฉัน,What should I do if I think that someone might be using me card?
+238,compromised_card,test,ฉันคิดว่าบัตรของฉันถูกนำข้อมูลไปใช้ในทางมิชอบ,I think my card has been compromised in some way.
+239,compromised_card,test,มีรายการที่ฉันไม่รู้จัก ฉันคิดว่ามีคนใช้บัตรของฉัน,I have transactions that I don't recognize - I think someone is using my card.
+240,contactless_not_working,pool,เครื่องรูดบัตรที่ฉันจ่ายไม่รับบัตร มีอะไรผิดปกติหรือเปล่า,The terminal I paid at wouldn't take my card. Is something wrong?
+241,contactless_not_working,pool,ทำไมแตะบัตรจ่ายค่ารถไฟฟ้าไม่ได้,Why wasn't my contactless accepted at the metro?
+242,contactless_not_working,pool,ช่วยตั้งค่าการจ่ายแบบแตะบัตรให้หน่อย,Help me to set up contactless payments.
+243,contactless_not_working,pool,แก้ปัญหาอย่างไรเมื่อแตะบัตรจ่ายไม่ได้,How do I troubleshoot when contactless doesn't work?
+244,contactless_not_working,pool,ทำไมการแตะบัตรของฉันใช้ไม่ได้,Why is my contactless not working?
+245,contactless_not_working,pool,ฉันจ่ายแบบแตะบัตรได้ไหม,Can I make a contactless payments?
+246,contactless_not_working,test,ซ่อมบัตรอย่างไรถ้าฟังก์ชันแตะจ่ายใช้ไม่ได้ตั้งแต่เช้า,How can I fix my card if the contactless function didn't work this morning?
+247,contactless_not_working,test,ต้องทำอย่างไรให้แตะจ่ายใช้งานได้,What do I have to do to get the contactless to work?
+248,contactless_not_working,test,ฉันงงว่าทำไมแตะบัตรจ่ายไม่ได้,I'm confused ass to why my contactless is not working.
+249,contactless_not_working,test,ฟังก์ชันแตะจ่ายของฉันเสีย,I have a contactless that's broken.
+250,country_support,pool,ขอบัตรที่ใช้ได้ในประเทศอื่นเช่นแอฟริกาและอินโดนีเซียได้ไหม,Can I get a card that works in other countries like Africa and Indonesia?
+251,country_support,pool,ขอบัตรในสหรัฐอเมริกาได้ไหม,Can I get a card in the US?
+252,country_support,pool,ขอบัตรของคุณในสหภาพยุโรปได้หรือเปล่า,Is it possible to get one the your cards in the EU?
+253,country_support,pool,ใช้ได้ทุกประเทศไหม,can I use it in any country?
+254,country_support,pool,สมัครบัตรอย่างไรถ้าฉันอยู่อเมริกา,How do I sign up for a card if I'm in America?
+255,country_support,pool,บัตรของคุณรองรับในประเทศไหนบ้าง,Where are you cards supported?
+256,country_support,test,คุณออกบัตรให้คนที่อาศัยอยู่ในสหรัฐฯ ไหม,Do you issue cards for someone living in the US?
+257,country_support,test,มีประเทศในยุโรปที่ไม่สามารถจัดส่งบัตรนี้ไปได้ไหม,Is there anywhere  In the  Eu  this card can not be delivered in
+258,country_support,test,มีบัตรให้บริการในสหภาพยุโรปไหม,Are cards available in the EU?
+259,country_support,test,คนที่อาศัยอยู่ในสหรัฐฯ ขอบัตรได้หรือไม่,Is it possible for a person who lives in the US to get a card?
+260,declined_card_payment,pool,คุณปฏิเสธการชำระเงินของฉัน,You have declined my  payment.
+261,declined_card_payment,pool,ฉันสงสัยว่าทำไมบัตรของฉันถูกปฏิเสธ,I was wondering why my card was declined
+262,declined_card_payment,pool,บัตรของฉันถูกปฏิเสธ,My card was refused
+263,declined_card_payment,pool,บัตรของฉันถูกตีกลับ,My card was rejected
+264,declined_card_payment,pool,การจ่ายด้วยบัตรของฉันถูกปฏิเสธ เพราะอะไร,"My card payment has been declined, why?"
+265,declined_card_payment,pool,ฉันลองซื้อของที่ร้านแต่บัตรถูกปฏิเสธ,I tried to make a purchase in the store but my card was declined.
+266,declined_card_payment,test,จ่ายด้วยบัตรไม่ได้,My card payment won't work.
+267,declined_card_payment,test,ทำไมบัตรของฉันถึงถูกปฏิเสธ,Why has my card declined
+268,declined_card_payment,test,การชำระเงินด้วยบัตรของฉันล้มเหลว,My card payment has failed.
+269,declined_card_payment,test,การชำระเงินถูกปฏิเสธได้อย่างไร,How can a payment be declined
+270,declined_cash_withdrawal,pool,ฉันเบิกเงินจากบัญชีไม่ได้เลย,I can't get any money from my account.
+271,declined_cash_withdrawal,pool,ฉันพยายามถอนเงินสดแต่ถูกปฏิเสธ,I tried to get funds in hard cash but it was rejected!
+272,declined_cash_withdrawal,pool,ทำไมตู้ ATM ไม่จ่ายเงินให้ฉัน,why wouldnt the atm give me money
+273,declined_cash_withdrawal,pool,ทำไมการถอนเงินสดที่ตู้ ATM ของฉันไม่สำเร็จ,Why is my ATM cash withdrawal not working?
+274,declined_cash_withdrawal,pool,บัตรของฉันใช้ได้จริงไหม เพิ่งลองใช้ครั้งแรก,Is my card actually working? It's the first time I tried using it
+275,declined_cash_withdrawal,pool,ฉันใช้ตู้ ATM ไม่ได้,I could not get the ATM to work
+276,declined_cash_withdrawal,test,ทำไมตู้ ATM ปฏิเสธการถอนเงินสดของฉัน,Why was my cash withdrawal declined by the ATM?
+277,declined_cash_withdrawal,test,ตอนฉันจะถอนเงินสด ระบบไม่อนุญาต,"When I tried to access my cash, I wasn't allowed!"
+278,declined_cash_withdrawal,test,ฉันเข้าถึงเงินของฉันที่ตู้ ATM ไม่ได้,I could not access my money at the ATM
+279,declined_cash_withdrawal,test,ตู้ ATM เสียหรือเปล่า ฉันกดเงินไม่ได้,Is the ATM broken? I can't get cash from it.
+280,declined_transfer,pool,ฉันลองซื้อของแล้วถูกปฏิเสธ และการโอนก็ถูกปฏิเสธตลอด ทำไม,"I tried to buy something and it was declined and my transfers keep getting declined, Why?"
+281,declined_transfer,pool,ทำไมการโอนเงินของฉันถูกปฏิเสธ,Why are my transfers getting declined?
+282,declined_transfer,pool,"ฉันควรทำอย่างไรกับข้อความ ""ปฏิเสธ"" ตอนโอนเงิน","What do I do with my ""decline"" message on a transfer?"
+283,declined_transfer,pool,ดูเหมือนการโอนของฉันถูกปฏิเสธ เพราะอะไร,Seems like my transfer was declined how come?
+284,declined_transfer,pool,โอนเงินไม่สำเร็จ ขึ้นสถานะ 'ถูกปฏิเสธ',"Unable to complete transfer, states 'declined'"
+285,declined_transfer,pool,ฉันได้รับข้อความว่าการโอนเงินถูกปฏิเสธ,I got a message that my transfer was declined.
+286,declined_transfer,test,ทำไมฉันถูกปฏิเสธตอนโอนเงิน,Why did I get declined during a transfer?
+287,declined_transfer,test,ทำไมการโอนเงินของฉันถูกปฏิเสธ ทั้งที่ก่อนหน้านี้ไม่เคยมีปัญหา,Why are my transfers getting declined?  I havent had a problem in the past.
+288,declined_transfer,test,จะโอนเงินอย่างไรไม่ให้ถูกปฏิเสธ,How can I find a way to transfer money without it being rejected?
+289,declined_transfer,test,การโอนเงินของฉันถูกปฏิเสธ,My transfer was rejected
+290,direct_debit_payment_not_recognised,pool,มีรายการตัดบัญชีที่ฉันต้องการโต้แย้ง,A debit came through that I need to dispute.
+291,direct_debit_payment_not_recognised,pool,ฉันไม่รู้จักรายการหักบัญชีอัตโนมัติในบัญชีของฉัน,I don't recognize the direct debit payment on my account.
+292,direct_debit_payment_not_recognised,pool,ทำไมใบแจ้งยอดมีรายการหักบัญชีอัตโนมัติที่ฉันไม่ได้ทำ,Why is there a direct debit payment on my statement that I didn't do?
+293,direct_debit_payment_not_recognised,pool,ฉันคิดว่าถูกตัดเงินผิดพลาดในรายการหักบัญชี,I think I was charged by mistake on my debit statement.
+294,direct_debit_payment_not_recognised,pool,แอปแสดงรายการหักบัญชีอัตโนมัติที่ฉันไม่ได้ทำ,The app shows Direct Debit payments that I didn't make
+295,direct_debit_payment_not_recognised,pool,ฉันไม่รู้จักรายการหักบัญชีอัตโนมัติในแอป,I don't recognize the direct debit payment from the app.
+296,direct_debit_payment_not_recognised,test,ใบแจ้งยอดของฉันมีรายการหักบัญชีอัตโนมัติแปลกๆ,My statement shows a strange direct debit.
+297,direct_debit_payment_not_recognised,test,ฉันต้องการความช่วยเหลือเรื่องรายการหักบัญชีที่ฉันไม่ได้ทำเอง,I need assistance addressing a direct debit that I did not do myself.
+298,direct_debit_payment_not_recognised,test,มีค่าธรรมเนียมหักบัญชีอัตโนมัติในแอปที่ฉันไม่ได้ทำ,There is a direct debit fee in the App that I didn't do.
+299,direct_debit_payment_not_recognised,test,ขอเงินคืนจากรายการหักบัญชีอัตโนมัติที่ฉันไม่ได้ทำได้อย่างไร,how do i get a refund for a direct debit payment i didn't make
+300,disposable_card_limits,pool,ช่วยบอกข้อจำกัดของบัตรใช้ครั้งเดียวหน่อย,Can you tell me the restrictions for the disposable cards?
+301,disposable_card_limits,pool,บัตรใช้ครั้งเดียวมีได้มากสุดกี่ใบ,What is the most amount of disposable cards allowable?
+302,disposable_card_limits,pool,บัตรใช้ครั้งเดียวมีได้กี่ใบต่อบัญชี,How many disposable  cards are available per account?
+303,disposable_card_limits,pool,ทำรายการเกิน 10 ครั้งด้วยบัตรใช้ครั้งเดียวได้ไหม,Can I do more than 10 transactions with a disposable card?
+304,disposable_card_limits,pool,ใช้บัตรเสมือนจ่ายเงินได้กี่ครั้ง,How many payments can I make using a virtual card?
+305,disposable_card_limits,pool,ดูรายละเอียดของบัตรใช้ครั้งเดียวได้ที่ไหน,Where can I find a list of descriptions the disposable cards have?
+306,disposable_card_limits,test,บัตรใช้ครั้งเดียวทำรายการได้กี่ครั้ง,What is the number of transactions I get with a disposable card?
+307,disposable_card_limits,test,บัตรใช้ครั้งเดียวมีข้อจำกัดอะไรไหม,Are there any restrictions for the disposable cards?
+308,disposable_card_limits,test,ถือบัตรใช้ครั้งเดียวได้กี่ใบ,How many disposable cards can you own?
+309,disposable_card_limits,test,ฉันอยากทราบข้อจำกัดของบัตรใช้ครั้งเดียว,I would like to know what the restrictions are for the disposable cards.
+310,edit_personal_details,pool,ทำไมฉันแก้ไขข้อมูลส่วนตัวไม่ได้,Why can't I edit my personal details?
+311,edit_personal_details,pool,ฉันแต่งงานแล้วและต้องการเปลี่ยนนามสกุล,I got married and need to change my name.
+312,edit_personal_details,pool,ฉันเพิ่งย้ายบ้าน แจ้งที่อยู่ใหม่ได้อย่างไร,I just moved. How do I give you my new address?
+313,edit_personal_details,pool,ช่วยแนะนำวิธีแก้ไขข้อมูลส่วนตัวของฉันหน่อย,Can you walk me through how I can edit some of my personal information?
+314,edit_personal_details,pool,ฉันแก้ไขรายละเอียดบัญชีได้ไหม,Am I able to modify my account details?
+315,edit_personal_details,pool,ฉันต้องอัปเดตที่อยู่,I need to update my address.
+316,edit_personal_details,test,ฉันต้องแก้ไขข้อมูลของฉัน,I need to modify my details.
+317,edit_personal_details,test,ฉันต้องเปลี่ยนเบอร์โทรศัพท์,I need to change my phone number.
+318,edit_personal_details,test,ที่อยู่ของฉันเปลี่ยนแล้วและอยากอัปเดต,My address details have changed and I want to update them
+319,edit_personal_details,test,แก้ไขข้อมูลส่วนตัวในบัญชีอย่างไร,How do I edit the personal details on my account?
+320,exchange_charge,pool,คุณคิดค่าธรรมเนียมอัตราแลกเปลี่ยนเท่าไร,How much do you charge for exchange rates?
+321,exchange_charge,pool,การแลกเปลี่ยนสกุลเงินมีค่าใช้จ่ายเพิ่มไหม,Do currency exchanges cost extra?
+322,exchange_charge,pool,แลกเปลี่ยนสกุลเงินต่างประเทศมีค่าธรรมเนียมไหม,Will I get charged on a foreign currencies exchange?
+323,exchange_charge,pool,ฉันต้องจ่ายเพิ่มไหมถ้าแลกเปลี่ยนสกุลเงิน,would I need to pay extra for exchanging currencies?
+324,exchange_charge,pool,มีค่าธรรมเนียมแลกเปลี่ยนเงินตราต่างประเทศไหม,Is there a few for exchanging foreign currencies?
+325,exchange_charge,pool,แลกเปลี่ยนสกุลเงินคิดเท่าไร,how much is it to exchange currency
+326,exchange_charge,test,ฉันต้องจ่ายเพิ่มไหมเมื่อแลกเงิน,Will I have to pay extra to exchange money?
+327,exchange_charge,test,การแลกเปลี่ยนเงินตราต่างประเทศมีค่าธรรมเนียมไหม,Is there a charge for exchanging foreign currencies?
+328,exchange_charge,test,การแลกเปลี่ยนมีค่าใช้จ่ายสูงกว่าหรือเปล่า,Do exchanges cost more?
+329,exchange_charge,test,ดูข้อมูลค่าธรรมเนียมแลกเปลี่ยนได้ที่ไหน,where do i find out about exchange fees
+330,exchange_rate,pool,เงินของฉันจะมีมูลค่าเท่าเดิมไหมเมื่อไปต่างประเทศ,Will my money be of equal value when I travel abroad?
+331,exchange_rate,pool,เงินของฉันมีมูลค่าเท่าไรในประเทศอื่น,What is my money worth in other countries?
+332,exchange_rate,pool,อัตราแลกเปลี่ยนวันหยุดสุดสัปดาห์เท่ากับวันธรรมดาไหม,Is the exchange rate the same on weekends as the weekdays?
+333,exchange_rate,pool,ทำไมอัตราแลกเปลี่ยนของคุณแต่ละวันไม่เท่ากัน,Why is your exchange rate different on different days?
+334,exchange_rate,pool,อัตราแลกเปลี่ยนที่ฉันจะได้รับเป็นเท่าไร,What's the foreign exchange rate I will receive?
+335,exchange_rate,pool,คุณกำหนดอัตราแลกเปลี่ยนอย่างไร,How do you decide what your exchange rates are?
+336,exchange_rate,test,ฉันจะรู้อัตราแลกเปลี่ยนได้อย่างไร,How will I know what the exchange rate is?
+337,exchange_rate,test,คุณคิดอย่างไรกับอัตราแลกเปลี่ยนนี้,What do you think of the exchange rate?
+338,exchange_rate,test,เวลาแลกเปลี่ยน อัตราเป็นเท่าไร,"When exchanging, how much are the rates?"
+339,exchange_rate,test,คุณแลกเปลี่ยนเงินอย่างไร,How do you do exchanges?
+340,exchange_via_app,pool,เปลี่ยนเป็นสกุลเงินอื่นได้อย่างไร,How can I change to another currency?
+341,exchange_via_app,pool,เปลี่ยนเงินของฉันเป็นอีกสกุลเงินได้ไหม,Can turn my money into another currency?
+342,exchange_via_app,pool,ต้องทำอย่างไรบ้างเพื่อแลกเปลี่ยนสกุลเงิน,What steps do I need to take to exchange currencies?
+343,exchange_via_app,pool,แลกเปลี่ยนสกุลเงินอะไรได้บ้าง,Whats types of currency can I exchange?
+344,exchange_via_app,pool,เปลี่ยนจาก AUD เป็น GBP ได้ไหม,Is it possible to change from AUD to GBP?
+345,exchange_via_app,pool,ฉันอาจต้องแลกเปลี่ยนระหว่าง USD กับ GBP แอปของคุณทำได้ไหม,"I might need to exchange between USD and GBP, is this possible with your app?"
+346,exchange_via_app,test,เปลี่ยนเป็นสกุลเงินอื่นได้อีกบ้าง,What other currencies are available to change to?
+347,exchange_via_app,test,เปลี่ยนเงินเป็นสกุลเงินที่ใช้ในประเทศอื่นได้อย่างไร,How to I switch my money for the money used in another country?
+348,exchange_via_app,test,ฉันอยากแลกเปลี่ยนสกุลเงินในแอป ทำอย่างไร,I would like to exchange currencies on the app. How do I do this?
+349,exchange_via_app,test,ใช้แอปแลกเปลี่ยนสกุลเงินอย่างไร,How do I use the app to exchange currencies?
+350,extra_charge_on_statement,pool,ทำไมในใบแจ้งยอดมีค่าธรรมเนียมเพิ่ม 1 ยูโร,Why is there an extra €1 fee in my statement?
+351,extra_charge_on_statement,pool,รายการเรียกเก็บหนึ่งปอนด์แปลกๆ ในบัญชีของฉันคืออะไร,What is this random charge of one pound doing on my account?
+352,extra_charge_on_statement,pool,ค่าธรรมเนียม 1 ดอลลาร์ที่ฉันโดนคืออะไร,what was the $1 fee i got
+353,extra_charge_on_statement,pool,มีค่าธรรมเนียมเล็กน้อยเพิ่มบนบัตรของฉัน ต้องทำอย่างไร,There is an extra small charge on my card! What do I do?
+354,extra_charge_on_statement,pool,ทำไมรายการที่ฉันทำถึงโดนเก็บ 1 ดอลลาร์,Why did a transaction I made charge me $1?
+355,extra_charge_on_statement,pool,ค่าธรรมเนียม 1 ยูโรที่เพิ่มในใบแจ้งยอดคืออะไร,What is the extra €1 on my statement for?
+356,extra_charge_on_statement,test,ฉันโดนเก็บค่าธรรมเนียมเพิ่ม 1 ดอลลาร์ในใบแจ้งยอดเมื่อไร,When did I get a $1 extra fee on my statement?
+357,extra_charge_on_statement,test,ช่วยอธิบายรายการเรียกเก็บ 1 ปอนด์ที่ผิดพลาดนี้ ฉันไม่ได้ซื้ออะไรในจำนวนนี้,Please explain the charge of 1L in error.  I have purchased nothing in this amount.
+358,extra_charge_on_statement,test,ทำไมใบแจ้งยอดของฉันมีค่าธรรมเนียมเพิ่ม,Why do i have an extra fee on my statement?
+359,extra_charge_on_statement,test,มีค่าธรรมเนียมเพิ่ม 1 ปอนด์ในแอป ทำไมถึงเก็บเพิ่ม,There is an extra 1£ charge on my app. Why did you charge me extra?
+360,failed_transfer,pool,ทำไมรายการโอนของฉันทำไม่สำเร็จ,Why can't my transfer complete?
+361,failed_transfer,pool,การโอนเงินไม่สามารถทำให้เสร็จสมบูรณ์ได้,A transfer could not be completed.
+362,failed_transfer,pool,ทำไมการโอนของฉันไม่ผ่าน,Why won't my transfer go through?
+363,failed_transfer,pool,หลังจากฉันพยายามโอนเงิน รายการล้มเหลว,"After I attempted a transfer, it failed."
+364,failed_transfer,pool,ดูได้อย่างไรว่าทำไมการโอนของฉันไม่ผ่าน,How can I find out why my transfer didn't go through?
+365,failed_transfer,pool,ทำไมการโอนเงินของฉันไม่สำเร็จ,Why did my transfer not work?
+366,failed_transfer,test,ฉันคิดว่าการโอนล้มเหลว ตอนนี้ควรทำอย่างไร,I think my transfer failed. What do I do now?
+367,failed_transfer,test,ทำไมการโอนของฉันถึงใช้ไม่ได้,Why didn't my transfer work?
+368,failed_transfer,test,การโอนของฉันล้มเหลว ช่วยด้วย,My transfer failed.  Help!
+369,failed_transfer,test,ฉันโอนเงินออกจากบัญชีไม่ได้,I was unable to transfer money from my account.
+370,fiat_currency_support,pool,คุณรองรับสกุลเงินจริงสกุลใดบ้างสำหรับการถือครองและแลกเปลี่ยน,What flat currencies do you support for holding and exchange?
+371,fiat_currency_support,pool,ฉันถือเงินได้กี่สกุลในบัญชี,How many currencies can I have money in in my account?
+372,fiat_currency_support,pool,แลกเป็นยูโรได้ไหม,Are you okay with exchanges to EUR?
+373,fiat_currency_support,pool,ช่วยบอกหน่อยว่าถือสกุลเงินอะไรได้บ้าง,Please tell me the types of currency I can hold.
+374,fiat_currency_support,pool,รองรับสกุลเงินทุกสกุลหรือเปล่า,Are all fiat currencies supported?
+375,fiat_currency_support,pool,สกุลเงินอะไรที่ใช้ถือครองได้,What fiat currencies are used for holdings?
+376,fiat_currency_support,test,ใช้สกุลเงินจริงสกุลไหนผ่านแอปนี้ได้บ้าง,Which fiat currencies can I use through this app?
+377,fiat_currency_support,test,ถ้าฉันเดินทางไปต่างประเทศ ถือเงินยูโรได้ไหม,"If I was travelling abroad, would I be able to hold currencies in euros?"
+378,fiat_currency_support,test,แลกเปลี่ยนสกุลเงินอะไรได้บ้าง,What currencies can I exchange?
+379,fiat_currency_support,test,คุณให้บริการแลกเป็นยูโรไหม,Do you provide currency exchange to Euros?
+380,get_disposable_virtual_card,pool,บัตรใช้ครั้งเดียวมีไว้ทำอะไร,What is the disposable card for?
+381,get_disposable_virtual_card,pool,สั่งบัตรเสมือนแบบใช้ครั้งเดียวได้อย่างไร,How to a go about ordering a disposable virtual card?
+382,get_disposable_virtual_card,pool,สร้างบัตรเสมือนแบบใช้ครั้งเดียวทำอย่างไร,How do I create a disposable virtual card?
+383,get_disposable_virtual_card,pool,ช่วยบอกวิธีใช้บัตรใช้ครั้งเดียวหน่อย,Will you tell me how I am supposed to use the disposable cards?
+384,get_disposable_virtual_card,pool,ขอบัตรเสมือนแบบใช้ครั้งเดียวได้อย่างไร,How can I get a disposable virtual card?
+385,get_disposable_virtual_card,pool,ทำไมฉันต้องใช้บัตรใช้ครั้งเดียว,Why would I need a disposable card?
+386,get_disposable_virtual_card,test,ช่วยอธิบายหน่อยว่าบัตรเสมือนแบบใช้ครั้งเดียวทำงานอย่างไร,Please explain how disposable virtual card work.
+387,get_disposable_virtual_card,test,สร้างบัตรเสมือนแบบใช้ครั้งเดียวได้อย่างไร,How can I create a disposable virtual card?
+388,get_disposable_virtual_card,test,ฉันสั่งบัตรเสมือนแบบใช้ครั้งเดียวได้ไหม,Am I able to order a disposable virtual card?
+389,get_disposable_virtual_card,test,ฉันไม่แน่ใจว่าบัตรเสมือนแบบใช้ครั้งเดียวทำงานอย่างไร ช่วยด้วย,I'm not sure how disposable virtual cards work. Please help.
+390,get_physical_card,pool,แล้วรหัส PIN ของบัตรล่ะ,"So, the card PIN?"
+391,get_physical_card,pool,ฉันยังไม่ได้รับรหัส PIN เกิดอะไรขึ้น,I didn't get a PIN yet. What gives?
+392,get_physical_card,pool,ฉันจะได้รับรหัส PIN ของบัตรอย่างไร,How do I get my card PIN?
+393,get_physical_card,pool,รหัส PIN ของฉันอยู่ที่ไหน,Where is my PIN?
+394,get_physical_card,pool,ตั้งรหัส PIN บัตรอย่างไร,How do I set up my card PIN?
+395,get_physical_card,pool,รหัส PIN ส่งมาทางไหน,How is my PIN sent?
+396,get_physical_card,test,ดูเลข PIN ได้ที่ไหน,Where is the PIN number found?
+397,get_physical_card,test,ดูรหัส PIN ใหม่ของฉันได้อย่างไร,How do I find my new pin?
+398,get_physical_card,test,รหัส PIN จะส่งมาพร้อมกับบัตรไหม,Will my pin number be sent with my card?
+399,get_physical_card,test,รหัส PIN จัดส่งอย่างไร,How is the PIN delivered?
+400,getting_spare_card,pool,ขอบัตรใบที่สองในบัญชีเดียวกันได้ไหม,Is there any way to get another card on the same account?
+401,getting_spare_card,pool,ถ้าขอบัตรเพิ่มต้องเสียค่าธรรมเนียมไหม,Am I gonna be charged for sending out more cards?
+402,getting_spare_card,pool,ฉันขอบัตรใบที่สองได้หรือเปล่า,Would I be able to get a second card?
+403,getting_spare_card,pool,การส่งบัตรเพิ่มมีค่าธรรมเนียมไหม,Is there a fee for sending out more cards?
+404,getting_spare_card,pool,ฉันต้องการบัตรจริงเพิ่ม,Physical cards are what I need more of
+405,getting_spare_card,pool,ฉันทำบัตรหายและต้องการบัตรใหม่ จะเสียค่าใช้จ่ายไหม,"I lost my card and need a new one, will it cost me?"
+406,getting_spare_card,test,ขอบัตรเพิ่มอย่างไร,How do I get extra cards?
+407,getting_spare_card,test,ถ้าฉันอยากให้ส่งบัตรเพิ่ม คุณคิดเงินเพิ่มไหม,"If I want to send out more cards, do you charge extra for that?"
+408,getting_spare_card,test,คุณส่งบัตรสำเนาให้ไหม,Do you send duplicate cards?
+409,getting_spare_card,test,ฉันขอบัตรอีกใบได้ไหม,Can I get another card?
+410,getting_virtual_card,pool,ขอบัตรเสมือนได้อย่างไร,How can I obtain a virtual card?
+411,getting_virtual_card,pool,ฉันอยากได้บัตรเสมือนสักใบ,I want to get my hands on one of those virtual cards!
+412,getting_virtual_card,pool,ฉันอยากได้บัตรเสมือน,I want to get a virtual card!
+413,getting_virtual_card,pool,มีบัตรเสมือนไหม,Are there virtual cards
+414,getting_virtual_card,pool,ขอบัตรเสมือนให้ฉันได้ไหม,Can you give me a virtual card?
+415,getting_virtual_card,pool,สั่งบัตรเสมือนผ่านเว็บไซต์ได้หรือเปล่า,Is there a way to order a virtual card on the website?
+416,getting_virtual_card,test,ฉันจะมีบัตรเสมือนที่เคยได้ยินมาได้ไหม,Do I get to have one of those virtual cards I've heard about?
+417,getting_virtual_card,test,ฉันสั่งบัตรเสมือนไปแล้วแต่ยังไม่ได้รับ,I ordered a virtual card but it hasn't come through yet
+418,getting_virtual_card,test,สั่งบัตรเสมือนได้ที่ไหน,Where would I order a virtual card?
+419,getting_virtual_card,test,บัตรเสมือนอยู่ที่ไหน,Where are the virtual cards?
+420,lost_or_stolen_card,pool,ถ้าบัตรหายหรือถูกขโมยต้องทำอย่างไร,What do I do if my card has been lost or stolen?
+421,lost_or_stolen_card,pool,ช่วยฉันตามหาบัตรที่หายได้ไหม,Could you assist me in finding my lost card?
+422,lost_or_stolen_card,pool,เบอร์โทรอายัดบัตรคือเบอร์อะไร,What's the phone number to freeze a card?
+423,lost_or_stolen_card,pool,มีคนขโมยบัตรของฉัน,Someone stole my card!
+424,lost_or_stolen_card,pool,ช่วยด้วย ฉันทำบัตรหาย ต้องทำอย่างไร,Help Me!  I lost my card.  What should I do?
+425,lost_or_stolen_card,pool,ช่วยด้วย บัตรของฉันหาย,Help! I lost my card!
+426,lost_or_stolen_card,test,บัตรของฉันถูกขโมย ต้องทำอย่างไร,My card was stolen. What do I need to do?
+427,lost_or_stolen_card,test,ฉันหาบัตรไม่เจอ,I lost track of my card
+428,lost_or_stolen_card,test,ฉันคิดว่าบัตรของฉันถูกขโมย,I think that my card has been stolen!
+429,lost_or_stolen_card,test,บัตรของฉันหายไป ช่วยด้วย,My card is missing.  Please help.
+430,lost_or_stolen_phone,pool,ฉันลืมโทรศัพท์ไว้ที่โรงแรม จึงเข้าแอปไม่ได้,"I forgot my phone at the hotel, so I can't access the app."
+431,lost_or_stolen_phone,pool,โทรศัพท์ฉันอยู่ที่โรงแรม จะใช้แอปได้อย่างไร,My phone is at the hotel.  How can I use the app?
+432,lost_or_stolen_phone,pool,ถ้าโทรศัพท์ถูกขโมยต้องทำอย่างไร,what to do about stolen phone
+433,lost_or_stolen_phone,pool,ถ้าทำโทรศัพท์หายควรทำอย่างไร,What should I do if I lost my phone?
+434,lost_or_stolen_phone,pool,โทรศัพท์หายไป ไม่อยากให้คนอื่นเข้าถึงข้อมูลบัญชี,"phone is gone, dont want others to access account information"
+435,lost_or_stolen_phone,pool,ฉันลืมโทรศัพท์ไว้ที่โรงแรม,I left my phone at the hotel.
+436,lost_or_stolen_phone,test,ฉันทำโทรศัพท์หาย ปิดการใช้งานแอปได้ไหม,I lost my phone. Can I disable to app?
+437,lost_or_stolen_phone,test,มีคนขโมยโทรศัพท์ของฉัน ขั้นตอนต่อไปคืออะไร,"Someone stole my phone, what is my next step?"
+438,lost_or_stolen_phone,test,ลืมโทรศัพท์ไว้ที่โรงแรม ใช้แอปไม่ได้,"left my phone at hotel, cant use app"
+439,lost_or_stolen_phone,test,ฉันทำโทรศัพท์หาย,I have lost my phone.
+440,order_physical_card,pool,บัตรมาตรฐานมีค่าธรรมเนียมอะไรบ้าง,What fees do you charge for the standard card?
+441,order_physical_card,pool,ฉันอยากได้บัตรจริงมาก ขอได้อย่างไร,I really want a physical card. How do I get one?
+442,order_physical_card,pool,บัตรจริงมีค่าใช้จ่ายไหม,Do physical cards cost money?
+443,order_physical_card,pool,คุณส่งบัตรไปที่ไหน,Where do we mail the card?
+444,order_physical_card,pool,บัตรจริงมีค่าธรรมเนียมไหม,Is there a charge for a physical card?
+445,order_physical_card,pool,ขอบัตรจริงฟรีได้ไหม หรือมีค่าใช้จ่าย,"Can I get a physical card for free, or is there a charge?"
+446,order_physical_card,test,บัตรของคุณจัดส่งไปที่ไหนบ้าง,Where are your cards delivered to?
+447,order_physical_card,test,ขอบัตรจริงได้ไหม,Can I get an actual card
+448,order_physical_card,test,รับบัตรจริงได้อย่างไร,How do i receive a physical card?
+449,order_physical_card,test,ฉันขอรับบัตรจริงอีกครั้งได้ไหม,Can I revive a physical card.
+450,passcode_forgotten,pool,ฉันเคยจำรหัสผ่านได้ แต่ตอนนี้จำไม่ได้แล้ว,"I used to know my password, but not anymore."
+451,passcode_forgotten,pool,เปลี่ยนรหัสผ่านเข้าแอปอย่างไร,How do I change my passcode?
+452,passcode_forgotten,pool,ฉันจำรหัสผ่านไม่ได้แล้ว,I don't know my password anymore.
+453,passcode_forgotten,pool,ฉันเผลอลืมรหัสผ่าน,I happened to forget my password
+454,passcode_forgotten,pool,รีเซ็ตรหัสผ่านอย่างไร,How do I reset my password?
+455,passcode_forgotten,pool,ฉันลืมรหัสผ่านเข้าแอป,I forgot my password to get into the app!
+456,passcode_forgotten,test,ฉันเข้าบัญชีไม่ได้,I can't access my account.
+457,passcode_forgotten,test,ฉันลืมรหัสเข้าแอปไปหมดเลย,I've completely forgot the code to get into the app.
+458,passcode_forgotten,test,รีเซ็ตรหัสผ่านได้ไหม,Can I reset the passcode?
+459,passcode_forgotten,test,ฉันจำรหัสเข้าแอปไม่ได้ รีเซ็ตให้ได้ไหม,"I can't remember my app code, can you reset it?"
+460,pending_card_payment,pool,ฉันสงสัยว่าทำไมการชำระเงินของฉันยังไม่เสร็จ ผ่านมานานแล้ว,"I was wondering why my payment hasn't gone through yet, its been a while."
+461,pending_card_payment,pool,ฉันชำระเงินแล้วแต่ยังขึ้นสถานะรอดำเนินการ,I made a payment but it's still pending
+462,pending_card_payment,pool,"ขึ้นว่า ""รอดำเนินการชำระเงิน"" ทำไมถึงขึ้นแบบนี้","It says ""pending payment?"" Why is it saying this?"
+463,pending_card_payment,pool,มีปัญหาอะไรทำให้การชำระเงินของฉันแสดงสถานะรอดำเนินการหรือเปล่า,Is there a problem that makes my payments show pending?
+464,pending_card_payment,pool,มีรายการชำระเงินหนึ่งรายการบนบัตรที่แสดงสถานะรอดำเนินการ,There is a single payment on my card which shows as pending.
+465,pending_card_payment,pool,การชำระเงินของฉันใช้เวลานานมาก,My payment is taking a long time to go through.
+466,pending_card_payment,test,ทำไมการจ่ายด้วยบัตรของฉันยังรอดำเนินการอยู่,How come my card payment is still pending?
+467,pending_card_payment,test,ที่ขึ้นว่ามีรายการชำระเงินรอดำเนินการหมายความว่าอย่างไร,What does it mean when it says I have a payment pending?
+468,pending_card_payment,test,การจ่ายด้วยบัตรยังรอดำเนินการ,Card payment still pending.
+469,pending_card_payment,test,ช่วยบอกหน่อยว่าทำไมรายการซื้อเมื่อเช้าขึ้นสถานะรอชำระเงิน,Could you please tell me why my purchases from this morning say payment is pending?
+470,pending_cash_withdrawal,pool,ฉันถอนเงินสดแล้วแต่ยังขึ้นสถานะรอดำเนินการ,I withdrew cash but it still shows as pending?
+471,pending_cash_withdrawal,pool,เงินสดที่ฉันกดจากตู้ ATM ยังอยู่ในบัญชี,The cash I got at the ATM is still in my account.
+472,pending_cash_withdrawal,pool,ทำไมการถอนเงินสดของฉันยังรอดำเนินการ,Why is my cash withdrawal still pending?
+473,pending_cash_withdrawal,pool,เงินสดที่ฉันฝากที่ตู้ ATM จะพ้นสถานะรอดำเนินการเมื่อไร,When will the cash that I put in the ATM be cleared from pending status?
+474,pending_cash_withdrawal,pool,ทำไมเงินฝากที่ตู้ ATM ของฉันยังไม่เสร็จสมบูรณ์,Why has my deposit in the ATM not cleared yet?
+475,pending_cash_withdrawal,pool,การถอนเงินของฉันรอดำเนินการ เพราะอะไร,"My withdrawal is pending, why?"
+476,pending_cash_withdrawal,test,การถอนเงินสดของฉันควรจะยังรอดำเนินการอยู่ไหม,Should my cash withdrawal still be pending?
+477,pending_cash_withdrawal,test,มีเหตุผลอะไรไหมที่การถอนเงินสดของฉันยังแสดงว่ารอดำเนินการ,Is there any reason my cash withdrawal still shows as pending?
+478,pending_cash_withdrawal,test,ฉันกดเงินจากตู้ ATM แล้วแต่ยังขึ้นรอดำเนินการ,I took out money from the ATM and it's still showing as pending?
+479,pending_cash_withdrawal,test,ฉันรอให้เห็นรายการถอนเงินสด แต่ยังไม่ขึ้น,I'm expecting to see a cash withdrawal but I'm still waiting.
+480,pending_top_up,pool,ฉันไม่แน่ใจว่าการเติมเงินสำเร็จหรือยัง,I'm not certain my top-up went through yet.
+481,pending_top_up,pool,การเติมเงินของฉันยังไม่เข้า,My top up hasn't gone through
+482,pending_top_up,pool,การเติมเงินของฉันจะค้างรอดำเนินการนานแค่ไหน,How long will my top-up stay pending?
+483,pending_top_up,pool,ฉันยังรอให้การเติมเงินผ่านอยู่,I'm still waiting for my top-up to go through
+484,pending_top_up,pool,การเติมเงินใช้เวลานานแค่ไหนกว่าจะเสร็จ,How long does it take for my top up to clear?
+485,pending_top_up,pool,ฉันรอการเติมเงินอยู่ ยังรอดำเนินการ,"I'm waiting on a top-up, its still pending"
+486,pending_top_up,test,มีเหตุผลอะไรไหมที่การเติมเงินของฉันยังรอดำเนินการ,Is there a reason that my top-up is still pending?
+487,pending_top_up,test,ผ่านมาสักพักแล้วตั้งแต่ที่ฉันเติมเงิน,It's been some time since refilled the top-up.
+488,pending_top_up,test,การเติมเงินของฉันดูเหมือนจะค้างรอดำเนินการนานมาก,My top-up seems to be pending for a long time?
+489,pending_top_up,test,ถึงฉันจะเติมเงินเข้าบัตรแล้ว แต่ก็ยังใช้ไม่ได้,"Even though I added money ey to the card, I couldn't use it"
+490,pending_transfer,pool,ฉันยังรอให้รายการโอนปรากฏอยู่,I am still waiting for a transfer to show
+491,pending_transfer,pool,ทำไมการโอนของฉันค้างสถานะรอดำเนินการ,Why is my transfer stuck on pending?
+492,pending_transfer,pool,การโอนเงินสำเร็จในที่สุด แต่สถานะรอดำเนินการอยู่นานแค่ไหน,"The transfer finally worked, but how long does it stay pending?"
+493,pending_transfer,pool,การโอนของฉันจะเสร็จเมื่อไร,when will my transfer clear
+494,pending_transfer,pool,สถานะรอดำเนินการใช้เวลานานแค่ไหนกว่าจะผ่าน,How long does it take for pending to go through
+495,pending_transfer,pool,การโอนของฉันจะหลุดจากสถานะรอดำเนินการภายในกี่วัน,how long will it take for my transfer to stop pending
+496,pending_transfer,test,ฉันมีรายการเงินออกอยู่รายการหนึ่ง,I have an outgoing transaction
+497,pending_transfer,test,ฉันงงว่าทำไมรายการโอนของฉันยังขึ้นรอดำเนินการบนเว็บไซต์,I'm confused as to why my transfer is still listed as pending on the website.
+498,pending_transfer,test,ทำไมรายการโอนของฉันยังขึ้นว่ารอดำเนินการ,Why does my transfer still say it is pending?
+499,pending_transfer,test,การโอนของฉันรอดำเนินการ เพราะอะไร,"My transfer is pending, why?"
+500,pin_blocked,pool,รหัส PIN ของฉันใช้ไม่ได้ ช่วยหน่อยได้ไหม,"My PIN is not working, can you help?"
+501,pin_blocked,pool,ปลดล็อกได้อย่างไร,How do I get unblocked?
+502,pin_blocked,pool,เว็บไซต์สำหรับปลดล็อก PIN คืออะไร,What's the web address to unblock my pin?
+503,pin_blocked,pool,ฉันใส่รหัส PIN อีกไม่ได้แล้ว,I can't input my pin again.
+504,pin_blocked,pool,ฉันลองใส่ PIN หลายครั้งเกินไป,I tried my PIN too many times
+505,pin_blocked,pool,ฉันใส่ PIN ผิดหลายครั้ง ทำไม PIN ของฉันถึงใช้ไม่ได้,I tried entering my pin several times incorrectly. Why isn't my pin working?
+506,pin_blocked,test,ฉันถูกล็อกเพราะใส่ PIN ผิดหลายครั้ง ช่วยฉันหน่อยได้ไหม,"I was blocked by using the wrong pin too many times, can you help me?"
+507,pin_blocked,test,ฉันถูกล็อกไม่ให้ใส่รหัส PIN,I am locked out from entering my pin.
+508,pin_blocked,test,ไปปลดล็อก PIN ได้ที่ไหน,Where do I go to unblock my PIN?
+509,pin_blocked,test,ฉันลองใส่ PIN ไม่ได้อีกแล้ว,I cannot try my PIN anymore.
+510,receiving_money,pool,รับเงินเป็นสกุลเงินอื่นได้ไหม,Can I receive payment in another currency?
+511,receiving_money,pool,รับเงินเดือนเป็นสกุลเงินอื่นได้หรือเปล่า,Is there any way to get my salary in a different currency?
+512,receiving_money,pool,เพื่อนของฉันอยากส่งเงินให้ เขามีวิธีใดบ้าง,My friend would like to send me money. What are the options available to them?
+513,receiving_money,pool,รับเงินเดือนเข้าบัญชีนี้ได้ไหม,Can my salary be received here?
+514,receiving_money,pool,ฉันรับเงินเดือนเป็นสกุล GBP ต้องตั้งค่าที่ไหนไหม,I use GBP for my salary deposits. Must I set this up somewhere?
+515,receiving_money,pool,รับเงินผ่านระบบนี้ได้ไหม,Can i get payed through this system?
+516,receiving_money,test,รับเงินเป็นสกุลเงินอื่นได้หรือไม่,Can I receive payments in another currency?
+517,receiving_money,test,โอนเงินเดือนมาที่นี่ได้ไหม,Can I transfer my salary onto here?
+518,receiving_money,test,คนอื่นส่งเงินให้ฉันได้ด้วยวิธีไหนบ้าง,Are there ways for other people to send me money?
+519,receiving_money,test,รับเงินเดือนเป็นสกุลเงินอื่นผ่านบัญชีนี้ได้ไหม,Can I receive my salary with this in another currency?
+520,request_refund,pool,ฉันต้องการคืนสินค้าและขอเงินคืน,I want a refund for an item
+521,request_refund,pool,คุณมีบริการคืนเงินไหม ฉันอยากคืนสินค้า,do you offer refunds? i would like to return purchase.
+522,request_refund,pool,คุณคืนเงินให้ลูกค้าไหม,Do you give refunds?
+523,request_refund,pool,ช่วยดำเนินการขอเงินคืนให้ฉันได้ไหม,Can you help me process a refund?
+524,request_refund,pool,ฉันขอเงินคืนจากสินค้าที่ซื้อได้ไหม,Am I able to get a refund for a purchase?
+525,request_refund,pool,ขั้นตอนการขอเงินคืนเป็นอย่างไร,What is the refund procedure?
+526,request_refund,test,ขอเงินคืนสำหรับสิ่งที่ฉันซื้อไปได้หรือเปล่า,is it possible to get a refund for something I purchased?
+527,request_refund,test,ขอเงินคืนสำหรับสินค้าได้ไหม,Can I get an item refunded?
+528,request_refund,test,คำสั่งซื้อของฉันต้องถูกยกเลิก,My order needs to be canceled.
+529,request_refund,test,ฉันอยากยกเลิกรายการซื้อของฉัน,I want my purchases cancelled.
+530,reverted_card_payment?,pool,ฉันคิดว่ารายการจ่ายด้วยบัตรของฉันถูกยกเลิก,I think a card payment I made was cancelled.
+531,reverted_card_payment?,pool,ฉันเพิ่งเช็คและเห็นว่าการชำระเงินถูกยกเลิก ทำไม,"I just checked and my payment was cancelled, why?"
+532,reverted_card_payment?,pool,ดูเหมือนรายการชำระเงินของฉันถูกตีกลับ,"My payment was put back, I think."
+533,reverted_card_payment?,pool,ถ้าขึ้นว่าการจ่ายด้วยบัตรถูกยกเลิก หมายความว่าอย่างไร,What does it mean if it says my card payment has been cancelled?
+534,reverted_card_payment?,pool,ฉันมีรายการชำระเงินที่ถูกยกเลิกของบัตรนี้,I have cancelled payments to this card.
+535,reverted_card_payment?,pool,การจ่ายด้วยบัตรของฉันไม่ได้ถูกตัดออกจากบัญชี,My card payment has not been withdrawn from my account
+536,reverted_card_payment?,test,การจ่ายด้วยบัตรของฉันถูกย้อนกลับ ทำไม,"My card payment was reverted, why?"
+537,reverted_card_payment?,test,ทำไมการชำระเงินในบัญชีของฉันถูกยกเลิก,Why was a payment cancelled on my account?
+538,reverted_card_payment?,test,ฉันเห็นว่าการจ่ายด้วยบัตรถูกยกเลิก ช่วยบอกเหตุผลได้ไหม,"I noticed my card payment was cancelled, can you tell me why?"
+539,reverted_card_payment?,test,ดูเหมือนว่าการจ่ายด้วยบัตรของฉันถูกยกเลิก,My card payment was cancelled it seems.
+540,supported_cards_and_currencies,pool,บัตรเครดิตอีกใบของฉันจากสหรัฐฯ จะรับไหม,Will my other US credit card be accepted?
+541,supported_cards_and_currencies,pool,ใช้สกุลเงินอะไรได้บ้าง,What currencies can I use?
+542,supported_cards_and_currencies,pool,ฉันมีบัตรเครดิตอีกใบจากสหรัฐฯ คุณรับไหม,I have one other credit card from the US. Do you take that?
+543,supported_cards_and_currencies,pool,ฉันมีบัตรอีกใบจากสหรัฐฯ คุณรับบัตรใบนั้นได้ไหม,I have another card from the U.S. Will you be able to accept that one?
+544,supported_cards_and_currencies,pool,ฉันอยากใช้ American Express เติมเงินเข้าบัญชีมากกว่า,I'd prefer to use my American Express when putting funds into my account.
+545,supported_cards_and_currencies,pool,ฉันอยากเติมเงินผ่านบัตรเครดิต คุณรองรับบัตรเครดิตอะไรบ้าง,"I would like to top up via credit card, which credit cards do you support?"
+546,supported_cards_and_currencies,test,รับ American Express ไหม,Is American Express accepted?
+547,supported_cards_and_currencies,test,เติมเงินจากบัตร Amex ได้อย่างไร,how can i add money from my amex card
+548,supported_cards_and_currencies,test,ใช้บัตร American Express เติมเงินเข้าบัญชีได้ไหม,Can I use my American Express card to add money into my account?
+549,supported_cards_and_currencies,test,บัตรเครดิตของฉันรองรับการเติมเงินไหม,Is my credit card supported for top-ups?
+550,terminate_account,pool,ฉันต้องการให้คุณลบบัญชีของฉันตอนนี้,I need you to delete my account now.
+551,terminate_account,pool,ช่วยลบบัญชีของฉันเดี๋ยวนี้,Please delete my account now.
+552,terminate_account,pool,ฉันขอยุติบัญชีของฉัน,I am asking to end my account.
+553,terminate_account,pool,ลบบัญชีตอนนี้ได้อย่างไร,How do I delete my account now
+554,terminate_account,pool,ฉันอยากยกเลิกบัญชี ฉันผิดหวังกับบริการของคุณมาก,I would like to invalidate my account.  I am very disappointed with your services.
+555,terminate_account,pool,ลบบัญชีได้ไหม,Is it possible to delete the account?
+556,terminate_account,test,ฉันอยากปิดการใช้งานบัญชีของฉัน,I want to inactivate my account.
+557,terminate_account,test,ฉันไม่ชอบบริการ ช่วยปิดบัญชีของฉันด้วย,"I don't like the services, please close my account"
+558,terminate_account,test,ฉันต้องการปิดบัญชีทันที,I need to terminate my account immediately.
+559,terminate_account,test,ช่วยฉันปิดบัญชีหน่อย,Help me close my account.
+560,top_up_by_bank_transfer_charge,pool,ค่าธรรมเนียมการโอนเงินเท่าไร,what is the price of a transfer?
+561,top_up_by_bank_transfer_charge,pool,การโอนแบบ SEPA จะคิดค่าธรรมเนียมเท่าไร,"For SEPA transfers, what kind of charge will be applied?"
+562,top_up_by_bank_transfer_charge,pool,ช่วยบอกค่าใช้จ่ายในการโอนเงินหน่อย,Can you tell me the cost of a transfer?
+563,top_up_by_bank_transfer_charge,pool,การรับเงินเข้าบัญชีนี้มีค่าธรรมเนียมไหม,Is there any fees associated with receiving money with this account?
+564,top_up_by_bank_transfer_charge,pool,ฉันจะถูกเก็บเงินเมื่อรับเงินโอนไหม,Will I be charged for receiving money?
+565,top_up_by_bank_transfer_charge,pool,การเติมเงินด้วยการโอนมีค่าธรรมเนียมเท่าไร,What are the fees for using transfer to top off my account?
+566,top_up_by_bank_transfer_charge,test,เติมเงินเข้าบัญชีมีค่าธรรมเนียมแบบไหน,What kind of fee is there to top-up my account?
+567,top_up_by_bank_transfer_charge,test,ทำรายการโอนเงินมีค่าใช้จ่ายเท่าไร,How much does it cost to make transfers?
+568,top_up_by_bank_transfer_charge,test,ทำไมคุณถึงเก็บค่าธรรมเนียมการโอน,why do you charge for transfers?
+569,top_up_by_bank_transfer_charge,test,การเติมเงินสดเข้าบัญชีมีค่าใช้จ่ายไหม,Does it cost me to add cash?
+570,top_up_by_card_charge,pool,เติมเงินฟรีหรือเปล่า,Is it free for top ups?
+571,top_up_by_card_charge,pool,เติมเงินเข้าบัญชีมีค่าใช้จ่ายเท่าไร,how much does it cost to add money
+572,top_up_by_card_charge,pool,ค่าธรรมเนียมการเติมเงินด้วยบัตรสหรัฐฯ ทุกใบเป็นเท่าไร,What are the top up charges for all US cards?
+573,top_up_by_card_charge,pool,มีตัวเลือกอะไรบ้างเวลาเติมเงินด้วยบัตรสหรัฐฯ,What options do I have when topping up a US card?
+574,top_up_by_card_charge,pool,เติมเงินเข้าบัตรมีค่าใช้จ่ายเท่าไร,how much does it cost to add money to my card
+575,top_up_by_card_charge,pool,คุณเก็บค่าธรรมเนียมการเติมเงินเข้าบัตรไหม,Do you charge a fee for topping up a card?
+576,top_up_by_card_charge,test,ค่าธรรมเนียมการเติมเงินผ่านบัตรเท่าไร,how much is the fee for topping by card
+577,top_up_by_card_charge,test,ถ้าฉันเติมเงินด้วยบัตรต่างประเทศ คุณจะเก็บเพิ่มไหม,Will you charge me more if I top up with an international card?
+578,top_up_by_card_charge,test,ค่าธรรมเนียมการเติมเงินเข้าบัตรเป็นเท่าไร,What is the charge for topping up a card?
+579,top_up_by_card_charge,test,ขอข้อมูลเกี่ยวกับการเติมเงินได้ไหม,Can I get information on topping up?
+580,top_up_by_cash_or_cheque,pool,เติมเงินสดได้ที่ไหน,where do I go to top up with cash?
+581,top_up_by_cash_or_cheque,pool,ใช้เช็คเติมเงินได้ไหม,can i use check to top up
+582,top_up_by_cash_or_cheque,pool,ฉันอยากเติมเงินด้วยเงินสด,I wish to be able to top up with cash.
+583,top_up_by_cash_or_cheque,pool,เติมเงินด้วยเงินสดได้ไหม,Can I top up with cash
+584,top_up_by_cash_or_cheque,pool,ช่วยหน่อย ฉันต้องเติมเงินสด,"I need a hand here, I need to top up cash."
+585,top_up_by_cash_or_cheque,pool,ฉันซื้อด้วยเงินสดหรือเช็คได้ไหม,Can I purchase with cash or cheque?
+586,top_up_by_cash_or_cheque,test,ช่วยด้วย ฉันต้องเติมเงินเข้าบัญชี ส่งเช็คไปที่ไหน,"Help, I need to top up my account. Where do I send a check?"
+587,top_up_by_cash_or_cheque,test,เติมเงินด้วยเช็คได้ไหม,Is it possible to top up using a cheque?
+588,top_up_by_cash_or_cheque,test,มีการเติมเงินด้วยเช็คไหม,Is there such thing as top up by cheque?
+589,top_up_by_cash_or_cheque,test,เติมเงินในยอดคงเหลือด้วยเช็คได้ไหม,Can I top up my balance with a cheque?
+590,top_up_failed,pool,ฉันเติมเงินแต่แอปปฏิเสธ,I topped up but the app denied it
+591,top_up_failed,pool,ทำไมการเติมเงินของฉันไม่สำเร็จ,Why did my top-up not work?
+592,top_up_failed,pool,การเติมเงินล้มเหลวได้เพราะสาเหตุใดบ้าง,What reasons would a topup fail?
+593,top_up_failed,pool,การเติมเงินของฉันล้มเหลวเพราะอะไร,For what reason did my top-up fail?
+594,top_up_failed,pool,ดูเหมือนข้อความของฉันส่งไม่สำเร็จ,It does not appear that my message went through.
+595,top_up_failed,pool,ฉันอยากเติมเงินเข้าบัญชี แต่ดูเหมือนจะไม่สำเร็จ,I wanted to top up my account and it doesn't look like it worked
+596,top_up_failed,test,ทำไมเติมเงินไม่ผ่าน,Why is it failing to top-up?
+597,top_up_failed,test,แก้ไขการเติมเงินในแอปให้ทำงานได้ถูกต้องอย่างไร,How can correct Top up with the app to work correctly?
+598,top_up_failed,test,ทำไมการเติมเงินของฉันล้มเหลว,Why has my top up failed?
+599,top_up_failed,test,ช่วยบอกหน่อยว่าทำไมบัตรเครดิตถูกปฏิเสธตอนเติมเงิน,Can you tell me why my credit card was declined while trying to top-up?
+600,top_up_limits,pool,การเติมเงินมีวงเงินสูงสุดไหม,Is there a limit to how much I can top up?
+601,top_up_limits,pool,คุณมีวงเงินการเติมเงินไหม,Do you have any top-up limits?
+602,top_up_limits,pool,เติมเงินได้สูงสุดเท่าไร,What's the amount that I can top-up?
+603,top_up_limits,pool,กฎเกณฑ์การเติมเงินเป็นอย่างไร,What are the rules for a top-up?
+604,top_up_limits,pool,เติมเงินจำนวนเท่าไรก็ได้ไหม,Can I top up any amount?
+605,top_up_limits,pool,อยากรู้ว่ามีจำนวนสูงสุดที่เติมได้ไหม,need to know if there is a maximum i can top up
+606,top_up_limits,test,วงเงินเติมเงินคือเท่าไร,what are limits to top up
+607,top_up_limits,test,ตั้งวงเงินเติมเงินเองได้ไหม,Can I create my own top-up limit?
+608,top_up_limits,test,เติมเงินเข้าบัตรได้มากที่สุดเท่าไร,What is the most that I can top-up to a card?
+609,top_up_limits,test,ช่วยบอกเรื่องวงเงินการเติมเงินหน่อย,Tell me about the limit for top ups.
+610,top_up_reverted,pool,การเติมเงินอัตโนมัติของฉันไม่สำเร็จ,My automatic top-up was unsuccessful
+611,top_up_reverted,pool,ทำไมการเติมเงินของฉันถึงถูกย้อนกลับ,Why would my top up be reverted?
+612,top_up_reverted,pool,ทำไมเงินที่เติมถึงถูกดึงกลับออกไป,Why did my top up get pulled back out?
+613,top_up_reverted,pool,การเติมเงินของฉันถูกยกเลิกหรือเปล่า,Has my top-up been cancelled?
+614,top_up_reverted,pool,คุณรองรับการเติมเงินไหม,Do you support top ups?
+615,top_up_reverted,pool,ช่วยบอกหน่อยว่าทำไมการเติมเงินของฉันถูกยกเลิก,Can you tell me why my top-up was canceled?
+616,top_up_reverted,test,ฉันคิดว่าการเติมเงินของฉันอาจถูกย้อนกลับ ต้องทำอย่างไร,"I think my top up may have been reverted, what do I do?"
+617,top_up_reverted,test,การเติมเงินของฉันถูกย้อนกลับ และฉันอยากรู้สาเหตุ,My top-up has been reverted and I would like to know why.
+618,top_up_reverted,test,ดูเหมือนว่าการเติมเงินของฉันถูกยกเลิก,Seems like my top up has been cancelled
+619,top_up_reverted,test,ฉันควรทำอย่างไร ฉันเติมเงินแล้วแต่แอปย้อนรายการกลับ,What should I do?  I topped off but the app reversed  it.
+620,topping_up_by_card,pool,ฉันใช้บัตรเติมเงินแล้ว แต่เงินไม่เข้า,"I used my card to top up, but the money is not there!"
+621,topping_up_by_card,pool,ต้องทำอย่างไรเพื่อโอนเงินด้วยบัตรเครดิต,What steps do I do to transfer money using my credit card?
+622,topping_up_by_card,pool,เติมเงินเข้าบัตรต้องทำอย่างไร,What do I do to Top up my card?
+623,topping_up_by_card,pool,ฉันไม่เห็นรายการเติมเงินในกระเป๋าเงินของฉัน,I don't see me 'top up' in my wallet
+624,topping_up_by_card,pool,ให้คนอื่นเข้าถึงบัญชีของฉันเพื่อเติมเงินได้ไหม,Can I let other people have access to my account in order to top up?
+625,topping_up_by_card,pool,ช่วยแสดงวิธีเติมเงินหน่อย,show me how to top up
+626,topping_up_by_card,test,โอนเงินด้วยบัตรเครดิตง่ายไหม,Is it simple to transfer money using my credit card?
+627,topping_up_by_card,test,เงินหายไปหลังจากที่ฉันเติมเงินเข้าบัญชี,The money disappeared after I topped up my account.
+628,topping_up_by_card,test,ถ้าฉันอยากให้เพื่อนเติมเงินให้ เขาทำได้ไหม,"If I want a friend to top off my account, can they?"
+629,topping_up_by_card,test,เพื่อนของฉันเติมเงินเข้าบัญชีฉันได้อย่างไร,How can my friends top up my account?
+630,transaction_charged_twice,pool,ฉันถูกเรียกเก็บเงินหลายครั้งสำหรับรายการเดียว,I was charged too many times for one transaction.
+631,transaction_charged_twice,pool,มีรายการที่แสดงซ้ำหลายครั้ง,I have a transaction that shows multiple times.
+632,transaction_charged_twice,pool,ทำไมฉันถูกเรียกเก็บเงินซ้ำสองครั้ง,Why am i being double charged for something?
+633,transaction_charged_twice,pool,ฉันถูกเรียกเก็บเงินเกิน,I have been overcharged.
+634,transaction_charged_twice,pool,ฉันต้องการให้ย้อนรายการออกจากบัญชี,I need a transaction reversed from my account.
+635,transaction_charged_twice,pool,ฉันมีรายการเรียกเก็บซ้ำสำหรับรายการเดียวกัน,I have duplicate charges for the same transaction
+636,transaction_charged_twice,test,ฉันถูกเรียกเก็บเงินซ้ำที่ร้านอาหาร ช่วยลบรายการที่สองให้ได้ไหม,I was double charged at a restaurant can you take the second charge off?
+637,transaction_charged_twice,test,ฉันถูกเรียกเก็บเงินหลายครั้งสำหรับสิ่งหนึ่ง,I was charged several times for something
+638,transaction_charged_twice,test,ทำไมฉันถูกเรียกเก็บเงินซ้ำ,Why was I double charged?
+639,transaction_charged_twice,test,ฉันทำรายการแค่ครั้งเดียวที่ร้านนี้ แต่ขึ้นหลายครั้ง,"I only made one transaction at this place, but it's appearing multiple times."
+640,transfer_fee_charged,pool,มีค่าธรรมเนียมจากการโอนที่ไม่ควรมี,There is a fee from a transfer that is not supposed to be here!
+641,transfer_fee_charged,pool,ทำไมฉันถูกเก็บค่าโอน ไม่ใช่ฟรีหรือ,Why am I being charged for transfers? Are they not free?
+642,transfer_fee_charged,pool,ฉันถูกเก็บค่าธรรมเนียมการโอน ช่วยบอกเหตุผลได้ไหม,"I was charged a fee for the transfer, but can you tell me why?"
+643,transfer_fee_charged,pool,ทำไมการโอนเงินถึงมีค่าธรรมเนียม,Why has transferring money resulted in a charge?
+644,transfer_fee_charged,pool,ทำไมฉันถูกเก็บค่าธรรมเนียมเพิ่มตอนโอนเงิน,Why was I charged this extra fee while doing a transfer?
+645,transfer_fee_charged,pool,ทำไมมีค่าธรรมเนียมเพิ่มในบัญชีจากการโอน,why was a extra fee added to my account for transfer ?
+646,transfer_fee_charged,test,ฉันโอนเงินแล้วถูกเก็บค่าธรรมเนียมที่ไม่ควรโดน,I did a transfer and was charged a fee that I shouldn't have been!
+647,transfer_fee_charged,test,ทำไมการโอนที่ฉันทำถึงมีค่าธรรมเนียม,why is there a fee for the transfer I made?
+648,transfer_fee_charged,test,ฉันต้องเสียค่าธรรมเนียมเพื่อโอนเงินไหม,Am I charged a fee to transfer funds?
+649,transfer_fee_charged,test,ฉันถูกเก็บค่าธรรมเนียมเพราะโอนเงิน,I got charged a fee for transferring money.
+650,transfer_into_account,pool,เงินของฉันหมดแล้ว มีวิธีใดบ้างที่เติมเงินเข้าบัญชีได้,My money is all gone. What ways are okay to add money to my account?
+651,transfer_into_account,pool,ฉันอยากโอนเงินจากบัญชีธนาคารอื่นเข้าบัญชีนี้,I want to transfer some money from my other bank account into this one.
+652,transfer_into_account,pool,ฉันต้องย้ายเงินจากบัญชีอื่นของฉันมาที่บัญชีนี้,I need to move money from one of my other accounts to this one.
+653,transfer_into_account,pool,ใช้การโอนผ่านธนาคารเติมเงินเข้าบัญชีอย่างไร,How do I use bank transfer to top up my account?
+654,transfer_into_account,pool,โอนเงินระหว่างบัญชีได้อย่างไร,How can I transfer money between accounts?
+655,transfer_into_account,pool,โอนเงินเข้าบัญชีธนาคารของฉันทำอย่างไร,How do I go about transferring money into my bank account?
+656,transfer_into_account,test,โอนเงินเข้าบัญชีของฉันง่ายแค่ไหน,How simple is it to transfer money into my account?
+657,transfer_into_account,test,ฉันต้องโอนเงินจากบัญชีธนาคารอื่นเข้าบัญชีธนาคารนี้,I need to transfer funds from my other bank account into this bank account.
+658,transfer_into_account,test,เติมเงินทำอย่างไร,How do I top up?
+659,transfer_into_account,test,โอนเงินระหว่างบัญชีสองบัญชีของฉันอย่างไร,How do I transfer money between two of my accounts?
+660,transfer_not_received_by_recipient,pool,ทำไมผู้รับเงินของฉันมองไม่เห็นรายการโอน,Why can't the recepient of my money transaction see it?
+661,transfer_not_received_by_recipient,pool,การโอนเงินให้เพื่อนใช้เวลานานแค่ไหน,How long will a transaction to a friend take?
+662,transfer_not_received_by_recipient,pool,ทำไมการโอนของฉันใช้เวลานานจนยังไม่เสร็จ,Why is my transfer taking so long to complete?
+663,transfer_not_received_by_recipient,pool,รายการเงินสดของฉันไม่แสดงในบัญชี,My cash transaction isn't showing on my account
+664,transfer_not_received_by_recipient,pool,ฉันโอนเงินสดไปแต่เงินไม่ถึง,I transferred some cash and it didn't arrive
+665,transfer_not_received_by_recipient,pool,ทำไมรายการที่ฉันโอนให้เพื่อนยังไม่ถึง,Why hasn't arrived yet a transaction I did to my friend?
+666,transfer_not_received_by_recipient,test,ฉันต้องรอนานแค่ไหนกว่ารายการจะเสร็จ,How long do I have  to wait for my transaction to be completed?
+667,transfer_not_received_by_recipient,test,ฉันใส่ข้อมูลร้านค้าผิดโดยบังเอิญ ควรทำอย่างไรต่อ,"i accidentally entered in my retailers information, what should i do next"
+668,transfer_not_received_by_recipient,test,มีเหตุผลอะไรไหมที่ผู้รับอาจมองไม่เห็นรายการโอนของฉัน,Is there a reason why a recipient might not see my money transaction
+669,transfer_not_received_by_recipient,test,ฉันยังรอรายการของฉันอยู่,I'm still waiting for my transaction.
+670,transfer_timing,pool,ถ้าฉันได้รับเงินโอนจากยุโรป จะใช้เวลานานแค่ไหนกว่าจะเข้าบัญชี,"If I get a transfer from Europe, how long until it is in my account?"
+671,transfer_timing,pool,คาดว่าการโอนจะเสร็จเมื่อไร,When can I expect the transfer to be complete?
+672,transfer_timing,pool,บัญชีของฉันจะได้รับเงินเมื่อไร,When will my account receive the money?
+673,transfer_timing,pool,เวลาโอนจากยุโรปใช้นานเท่าไร,What's the transfer time from Europe?
+674,transfer_timing,pool,ส่งเงินจากประเทศจีนได้เร็วไหม ใช้เวลานานแค่ไหน,Can I quickly send a transfer from China?  How long will it take?
+675,transfer_timing,pool,ฉันกำลังรับเงินโอนจากยุโรป จะใช้เวลานานเท่าไร,"I'm having money transferred from Europe, how long will this take?"
+676,transfer_timing,test,การโอนในยุโรปใช้เวลาประมาณเท่าไร,What is the timeframe for a transfer in Europe?
+677,transfer_timing,test,การโอนใช้เวลานานแค่ไหนกว่าจะเข้าบัญชี,How long does a transfer take to reach one's account.
+678,transfer_timing,test,เงินใช้เวลานานแค่ไหนกว่าจะถึงบัญชี,What is the length of time for money to reach the account?
+679,transfer_timing,test,การโอนเงินใช้เวลาเท่าไร,what is the time frame for transfers
+680,unable_to_verify_identity,pool,ฉันพิสูจน์ตัวตนไม่ได้,I am not able to prove my identity
+681,unable_to_verify_identity,pool,ฉันยืนยันตัวตนผ่านแอปไม่ได้,I can't verify identity through the app.
+682,unable_to_verify_identity,pool,แอปไม่เชื่อว่าเป็นตัวฉัน,The app doesn't think it's me.
+683,unable_to_verify_identity,pool,ทำไมฉันถึงยืนยันบัตรประจำตัวไม่ได้,Why am I not allowed to verify my id?
+684,unable_to_verify_identity,pool,ฉันไม่มีเอกสารยืนยันตัวตน,I dont have identification
+685,unable_to_verify_identity,pool,แอปทำงานผิดปกติ ไม่รู้จักว่าเป็นฉัน,"app malfunctioning, does not know its me"
+686,unable_to_verify_identity,test,ช่วยฉันยืนยันตัวตนหน่อย,Help me verify my identity.
+687,unable_to_verify_identity,test,บัตรประจำตัวของฉันมีปัญหาอะไร ฉันยืนยันไม่ได้,What's wrong with my ID? I can't verify it.
+688,unable_to_verify_identity,test,ฉันยืนยันบัตรประจำตัวสำเร็จแล้ว,I can get my identification verified.
+689,unable_to_verify_identity,test,ทำไมตัวตนของฉันยังไม่ได้รับการยืนยัน,Why is my identity not verified?
+690,verify_my_identity,pool,ต้องใช้เอกสารอะไรสำหรับการตรวจสอบตัวตน,What documentation is needed for the identity check?
+691,verify_my_identity,pool,ทำไมฉันต้องพิสูจน์ตัวตน,why must I prove ID
+692,verify_my_identity,pool,ฉันต้องเตรียมเอกสารยืนยันตัวตนอะไรบ้าง,What do I need in regards to identification?
+693,verify_my_identity,pool,ยืนยันบัตรประจำตัวอย่างไร,How do I verify my ID?
+694,verify_my_identity,pool,ใช้อะไรยืนยันตัวตนได้บ้าง,What can I use to verify my identity?
+695,verify_my_identity,pool,ขั้นตอนการยืนยันตัวตนมีอะไรบ้าง,What are the steps to verify identity?
+696,verify_my_identity,test,ใช้เอกสารยืนยันตัวตนประเภทไหนได้บ้าง,What forms of ID should I use for verification?
+697,verify_my_identity,test,ต้องใช้เอกสารอะไรสำหรับการตรวจสอบตัวตนนี้,Which documents do I need for this identity check?
+698,verify_my_identity,test,พิสูจน์ได้อย่างไรว่าฉันเป็นใคร,How can I prove who I am?
+699,verify_my_identity,test,ฉันจะพิสูจน์ตัวตนของฉันได้อย่างไร,How do I prove I am who I am?
+700,verify_source_of_funds,pool,ตรวจสอบแหล่งที่มาของเงินในบัญชีได้ที่ไหน,Where can I check out the source of available funds in my account?
+701,verify_source_of_funds,pool,หาแหล่งที่มาของเงินที่ใช้ได้ในบัญชีได้อย่างไร,How can I find the source for my available funds and money?
+702,verify_source_of_funds,pool,ทำไมฉันต้องยืนยันแหล่งที่มาของเงิน,Why do I need to verify my funds?
+703,verify_source_of_funds,pool,ต้องการทราบว่าเงินมาจากไหน,need to know where money comes from
+704,verify_source_of_funds,pool,ดูแหล่งที่มาของเงินของฉันได้อย่างไร,How do I find out my source of funds?
+705,verify_source_of_funds,pool,ดูได้ที่ไหนว่าเงินมาจากไหน,Where can I see where funds came from?
+706,verify_source_of_funds,test,ฉันอยากยืนยันแหล่งที่มาของเงินของฉัน,I would like to verify my source of funds.
+707,verify_source_of_funds,test,บอกได้อย่างไรว่าเงินมาจากแหล่งใด,How can I tell where the money came from?
+708,verify_source_of_funds,test,เงินในบัญชีของฉันมาจากแหล่งใดบ้าง,What are the sources for the funds in my account?
+709,verify_source_of_funds,test,มีวิธีตรวจสอบยอดเงินคงเหลือของฉันไหม,Is there a way for me to check my balance?
+710,verify_top_up,pool,รหัสยืนยันแสดงที่ไหน,Where is the verification code display?
+711,verify_top_up,pool,ยืนยันบัตรที่ใช้เติมเงินได้อย่างไร,How do I go about verifying the top-up card?
+712,verify_top_up,pool,บัตรที่ใช้เติมเงินต้องยืนยันอย่างไร,The top-up card is verified how?
+713,verify_top_up,pool,ทำไมการเติมเงินต้องมีการยืนยัน,Why does top-up require verification?
+714,verify_top_up,pool,ดูรหัสยืนยันการเติมเงินได้ที่ไหน,Where can i find my top-up verification code?
+715,verify_top_up,pool,ฉันหารหัสยืนยันบัตรเติมเงินไม่เจอ,I can't find the top-up card verification code.
+716,verify_top_up,test,ต้องทำอย่างไรเพื่อยืนยันการเติมเงิน,What do I do to verify a top-up?
+717,verify_top_up,test,ยืนยันตัวตนบัตรที่ใช้เติมเงินอย่างไร,How do i authenticate a top-up card?
+718,verify_top_up,test,ช่วยฉันหารหัสยืนยันการเติมเงินหน่อย,Please help me find my top-up verification code
+719,verify_top_up,test,ฉันไม่เห็นรหัสยืนยันที่ไหนเลย,I can't see a verification code anywhere
+720,virtual_card_not_working,pool,ทำไมฉันจ่ายเงินหลายครั้งด้วยบัตรเสมือนไม่ได้,Why can't I make multiple payments with my virtual card?
+721,virtual_card_not_working,pool,ช่วยด้วย บัตรเสมือนแบบใช้ครั้งเดียวของฉันใช้งานไม่ถูกต้อง,Please help me.  My disposable virtual card won't work right.
+722,virtual_card_not_working,pool,บัตรเสมือนแบบใช้ครั้งเดียวของฉันประมวลผลการชำระเงินไม่ได้,My disposable virtual card wouldn't process my payment?
+723,virtual_card_not_working,pool,ต้องทำอย่างไรให้บัตรเสมือนใช้งานได้,What do I have to do to get the virtual card to work?
+724,virtual_card_not_working,pool,ฉันทำให้บัตรเสมือนใช้งานไม่ได้เลย,I can't seem to get my virtual card to work.
+725,virtual_card_not_working,pool,บัตรเสมือนแบบใช้ครั้งเดียวของฉันใช้ไม่ได้,I cannot get my disposable virtual card to work
+726,virtual_card_not_working,test,บัตรเสมือนแบบใช้ครั้งเดียวของฉันถูกปฏิเสธ,My disposable virtual card got rejected
+727,virtual_card_not_working,test,ทำอย่างไรให้บัตรเสมือนนี้ใช้งานได้สักที,How do I get this damn virtual card to work?
+728,virtual_card_not_working,test,ถ้าบัตรเสมือนแบบใช้ครั้งเดียวใช้ไม่ได้ต้องทำอย่างไร,What do I do if my disposable virtual card doesn't work?
+729,virtual_card_not_working,test,บัตรเสมือนแบบใช้แล้วทิ้งของฉันใช้ไม่ได้,My throwaway virtual card won't work
+730,visa_or_mastercard,pool,ต้องทำอย่างไรเพื่อขอบัตร Visa,What do I have to do to get a Visa card?
+731,visa_or_mastercard,pool,ขอได้ทั้ง Visa และ Mastercard ไหม,Can both a Visa and Mastercard be received from you?
+732,visa_or_mastercard,pool,เลือกได้ทั้ง Visa และ Mastercard หรือเปล่า,Can both Visa and Mastercard be chosen?
+733,visa_or_mastercard,pool,รับ Visa และ Mastercard ไหม,Are visa and mastercard accepted
+734,visa_or_mastercard,pool,ฉันต้องการบัตร Visa,I need a Visa card
+735,visa_or_mastercard,pool,ฉันอยากได้บัตร Mastercard มากกว่า,I prefer to get a Mastercard.
+736,visa_or_mastercard,test,ฉันเลือกประเภทบัตรที่จะใช้ได้ไหม,Can I choose what card I can use
+737,visa_or_mastercard,test,ฉันสนใจบัตร Visa หรือ Mastercard คุณมีให้ไหม,I am interested in a Visa or Mastercard. Do you offer them?
+738,visa_or_mastercard,test,ฉันอยากได้ทั้ง Visa และ Mastercard ขอจากคุณได้ทั้งสองใบไหม,"I want to get a Visa and Mastercard, is it possible to get both from you?"
+739,visa_or_mastercard,test,ใช้ Visa หรือ Mastercard มีความแตกต่างไหม,Does it matter if I use Visa or Mastercard?
+740,why_verify_identity,pool,ทำไมคุณต้องตรวจสอบยืนยันตัวตน,Why do you need to perform identity verification?
+741,why_verify_identity,pool,ฉันจำเป็นต้องยืนยันตัวตนไหม,Must I verify my identity?
+742,why_verify_identity,pool,ข้ามการยืนยันตัวตนได้ไหม,Can we skip verifying?
+743,why_verify_identity,pool,ทำไมฉันต้องให้ใบขับขี่กับคุณ,Why do I have to give you my drivers license
+744,why_verify_identity,pool,ฉันจะไม่ยืนยันตัวตน,I'm not verifying my identity.
+745,why_verify_identity,pool,ฉันยังรอการยืนยันอยู่ ใช้บัญชีก่อนได้รับการยืนยันได้ไหม,I am still waiting for verification.  Can I use my account before I am verified?
+746,why_verify_identity,test,คุณนำข้อมูลยืนยันตัวตนทั้งหมดที่เก็บจากฉันไปทำอะไร,What do you do with all the identity information you're collecting from me?
+747,why_verify_identity,test,ใช้บัญชีก่อนยืนยันตัวตนเสร็จได้ไหม,Can I use my account before the identity verification is complete?
+748,why_verify_identity,test,ทำไมคุณต้องยืนยันตัวตนของฉัน,Why do you need to verify my identity?
+749,why_verify_identity,test,ถ้าการยืนยันตัวตนของฉันยังไม่ผ่าน ใช้บัญชีได้ไหม,If my identy verifacation hasn't gone through can I use my account?
+750,wrong_amount_of_cash_received,pool,ทำไมฉันถอนเงิน 100 ดอลลาร์ไม่ได้,Why can't I take $100 out
+751,wrong_amount_of_cash_received,pool,ตู้ ATM จ่ายเงินให้ฉันแค่ 20 ดอลลาร์แทนที่จะเป็น 100,ATM only gave me $20 instead of $100
+752,wrong_amount_of_cash_received,pool,ฉันพยายามถอน 100 ดอลลาร์แต่ได้แค่ 20 เกิดอะไรขึ้น,I tried to withdraw $100 but only got $20. What happened?
+753,wrong_amount_of_cash_received,pool,ทำไมฉันได้แค่ 20 ดอลลาร์ ไม่ใช่เต็มจำนวนที่ต้องการ,Why did I only get $20 now the full amount I wanted?
+754,wrong_amount_of_cash_received,pool,ฉันกดเงินสดแต่ได้ไม่ครบ,I asked for cash but I did not receive all the funds
+755,wrong_amount_of_cash_received,pool,ตู้ ATM ไม่จ่ายเงินตามจำนวนที่ฉันขอ,The ATM didn't give me the amount I asked for
+756,wrong_amount_of_cash_received,test,คุณจ่ายเงินฉันขาดตอนที่ฉันถอนเงิน,You shorted me money when I tried to make a withdrawal.
+757,wrong_amount_of_cash_received,test,ฉันไม่ได้รับเงินสดครบตามที่ขอ,I didn't get all the cash I asked for
+758,wrong_amount_of_cash_received,test,ฉันได้แค่ 20 ดอลลาร์ตอนที่พยายามถอน 100,I was only given $20 when I tried to get $100
+759,wrong_amount_of_cash_received,test,ฉันขอเงินสดมากกว่าที่ได้รับ,I asked for more cash than what was received
+760,wrong_exchange_rate_for_cash_withdrawal,pool,อัตราแลกเปลี่ยนของฉันไม่ถูกต้องตอนกดเงินสด,My exchange rate is wrong when I get cash.
+761,wrong_exchange_rate_for_cash_withdrawal,pool,ใช้อัตราแลกเปลี่ยนผิดตอนใช้เงินต่างประเทศที่ตู้ ATM,Rates were applied wrong while using foreign currency at an ATM.
+762,wrong_exchange_rate_for_cash_withdrawal,pool,อัตราแลกเปลี่ยนสำหรับการกดเงินสดต่างประเทศถูกใช้ผิด,The exchange rate for case abroad is applied wrong.
+763,wrong_exchange_rate_for_cash_withdrawal,pool,ฉันไม่คิดว่าอัตราแลกเปลี่ยนถูกต้อง,I don't think the exchange rate was right.
+764,wrong_exchange_rate_for_cash_withdrawal,pool,อัตราแลกเปลี่ยนวันหยุดสุดสัปดาห์สำหรับการกดเงินสดเป็นเท่าไร,what are weekend rates for getting cash
+765,wrong_exchange_rate_for_cash_withdrawal,pool,การถอนเงินสดของฉันเกิดอะไรขึ้น อัตราแลกเปลี่ยนผิด,what is going on with my cash withdrawal? the exchange rate is wrong
+766,wrong_exchange_rate_for_cash_withdrawal,test,ฉันได้เงินสดไม่ถูกต้องเพราะอัตราแลกเปลี่ยน,I didn't get the right amount of  cash because of the exchange rate.
+767,wrong_exchange_rate_for_cash_withdrawal,test,อัตราแลกเปลี่ยนสำหรับตู้ ATM สกุลเงินต่างประเทศเป็นเท่าไร,what are the exchange rates for foreign currency ATMs
+768,wrong_exchange_rate_for_cash_withdrawal,test,ฉันโดนใช้อัตราแลกเปลี่ยนผิดกับเงินสดที่กดในต่างประเทศ,I had the wrong exchange rate applied to some cash I got abroad.
+769,wrong_exchange_rate_for_cash_withdrawal,test,อัตราแลกเปลี่ยนสำหรับการกดเงินสดเป็นเท่าไร,what are the exchange rates for getting cash
